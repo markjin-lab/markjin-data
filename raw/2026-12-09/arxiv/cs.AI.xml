@@ -1,0 +1,2380 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Wlqoh6MzMwsFAZR/0iqJ30ff8ss</id>
+  <title>arXiv Query: search_query=cat:cs.AI&amp;id_list=&amp;start=0&amp;max_results=50</title>
+  <updated>2026-12-08T20:46:43Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.AI&amp;start=0&amp;max_results=50&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>217973</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11716v1</id>
+    <title>EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders</title>
+    <updated>2026-12-07T18:59:56Z</updated>
+    <link href="https://arxiv.org/abs/2612.11716v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11716v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-conditioned prior. We find that a subset of our latents is largely specific to head, upper-face, or lip motion. Sampling these groups at their own temperatures, which we call latent-informed sampling, increases diversity without compromising lip accuracy. Experiments show that EVATalk reduces lip vertex error by 20% over DiffPoseTalk at similar diversity, and by 4% over ARTalk while generating 1.8$\times$ the expression diversity and 2.7$\times$ the head-pose diversity. Our streaming variant, EVATalk-RT, reduces latency 12$\times$ relative to ARTalk at the cost of 5% higher lip vertex error.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:59:56Z</published>
+    <arxiv:comment>Project page: https://anantarb.github.io/evatalk</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Ananta R. Bhattarai</name>
+    </author>
+    <author>
+      <name>Helge Rhodin</name>
+    </author>
+    <author>
+      <name>Vladislav Golyanik</name>
+    </author>
+    <author>
+      <name>Kaede Shiohara</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11717v1</id>
+    <title>PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction</title>
+    <updated>2026-12-07T18:59:56Z</updated>
+    <link href="https://arxiv.org/abs/2612.11717v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11717v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely, optimization-based methods achieve spatiotemporal consistency and compactness, but their costly per-scene optimization limits low-latency applications. To bridge this gap, we introduce PointSplatV2, a query-based feed-forward framework for reconstructing 4D Gaussians. Given multi-view temporal observations, PointSplatV2 first uses a multi-view image encoder to construct a latent field from the input frames. It then builds key-spatiotemporal queries that sparsely yet completely cover the spatial projection of the 4D scene at a key timestep. Each query then aggregates features from this latent field via cross-attention and directly decodes a 4D Gaussian representation. This simple yet effective formulation gathers temporal observations onto shared queries to avoid dense per-frame discrete prediction, and lets the continuous representation render stably across time. To extend this formulation to longer sequences, we introduce the Boundary-Aware Sequential Training (BAST) strategy, which enforces temporal coherence at sequence interfaces. Experiments show that PointSplatV2 outperforms the evaluated feed-forward 4D baseline in quality and compactness at low latency.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:59:56Z</published>
+    <arxiv:comment>Project Page: https://aigc3d.github.io/PointSplatV2</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yujie Guo</name>
+    </author>
+    <author>
+      <name>Lingteng Qiu</name>
+    </author>
+    <author>
+      <name>Yihui Yang</name>
+    </author>
+    <author>
+      <name>Yudong Jin</name>
+    </author>
+    <author>
+      <name>Rui Peng</name>
+    </author>
+    <author>
+      <name>Zilong Dong</name>
+    </author>
+    <author>
+      <name>Xiaowei Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11711v1</id>
+    <title>Action Decision Models for Computer Use</title>
+    <updated>2026-12-07T18:59:22Z</updated>
+    <link href="https://arxiv.org/abs/2612.11711v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11711v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over $5\%$ with local browsers and $7.2%\%$ under stealth browsers, including about $10%\%$ on WebVoyager. Qwen3.5-9B SFT with ADM reaches $60.1%\%$ success on OSWorld-Verified. A compact 4M-parameter head matches the 4B decoder's web success with about $40%\%$ fewer system FLOPs. Reusing the preferences for actor learning improves success by $5.7%\%$ through offline preference training and by up to $8\%$ over outcome-only baselines in online RL on Online-Mind2Web.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:59:22Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Zixian Ma</name>
+    </author>
+    <author>
+      <name>Piotr Teterwak</name>
+    </author>
+    <author>
+      <name>David An</name>
+    </author>
+    <author>
+      <name>Jiayuan Yan</name>
+    </author>
+    <author>
+      <name>Qijia He</name>
+    </author>
+    <author>
+      <name>Xunmei Liu</name>
+    </author>
+    <author>
+      <name>Arijit Ray</name>
+    </author>
+    <author>
+      <name>Shaoxuan Li</name>
+    </author>
+    <author>
+      <name>Linxin Song</name>
+    </author>
+    <author>
+      <name>Bryan A. Plummer</name>
+    </author>
+    <author>
+      <name>Kate Saenko</name>
+    </author>
+    <author>
+      <name>Zihan Wang</name>
+    </author>
+    <author>
+      <name>Jason Ren</name>
+    </author>
+    <author>
+      <name>Ranjay Krishna</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11710v1</id>
+    <title>How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies</title>
+    <updated>2026-12-07T18:59:22Z</updated>
+    <link href="https://arxiv.org/abs/2612.11710v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11710v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation. Our results show that the preferred strategy depends on prompt complexity and cost assumptions: parallel sampling remains competitive for simpler prompts and high-throughput settings, while iterative refinement becomes increasingly useful as prompts require more object, spatial, numeric, and relational bindings. Surprisingly, step-by-step generation does not consistently inherit the benefits of step-by-step reasoning in language models, since early visual decisions about field of view, layout, scale, and resolution can constrain later edits. Across fixed budgets, our proposed hybrid policies often provide the strongest accuracy-cost tradeoff through combinations of exploration, construction, and refinement. With only an 8-step Qwen-Image-2.1-Turbo and Inkling 2 Mini, our best hybrid policy beats GPT-Image-2.6 (flare) in prompt adherence on GenEval2 and T2I-CoReBench, and matches Nano Banana 2 and Pro on the latter, at lower cost per prompt. Finally, we show that refinement-based scaling is bottlenecked by verifier and editor reliability, and that adaptive routing can recover much of the benefit of fixed hybrid policies at lower average cost in a proof-of-concept study on Qwen-Image. Together, our findings provide practical guidance for scaling test-time compute in visual generative models.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:59:22Z</published>
+    <arxiv:comment>NeurIPS 2026 (Evaluations and Datasets Track). Project page: https://tts-eval-visgen.github.io</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Shantanu Jaiswal</name>
+    </author>
+    <author>
+      <name>Mihir Prabhudesai</name>
+    </author>
+    <author>
+      <name>Nikash Bhardwaj</name>
+    </author>
+    <author>
+      <name>Zheyang Qin</name>
+    </author>
+    <author>
+      <name>Amir Zadeh</name>
+    </author>
+    <author>
+      <name>Chuan Li</name>
+    </author>
+    <author>
+      <name>Katerina Fragkiadaki</name>
+    </author>
+    <author>
+      <name>Deepak Pathak</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11704v1</id>
+    <title>Data-Aware Inductive Miner (Extended Version)</title>
+    <updated>2026-12-07T18:58:19Z</updated>
+    <link href="https://arxiv.org/abs/2612.11704v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11704v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data never influences which structure is discovered. We extend the Inductive Miner to discover Data Petri Nets (DPNs) from event logs that record data. We introduce data-aware process trees, which add two kinds of guards to process trees: execution guards, describing how each activity computes the values it writes from the values it reads, and control-flow guards, stating when each branch of a choice or loop is taken. The Data-Aware Inductive Miner (DAIM) requires every branch of a choice or loop cut to have a synthesized guard over the recorded data that clears an accuracy threshold, so the data can reject a decomposition that the activity ordering supports. A portfolio of SMT-based syntax-guided synthesis and decision-tree learning synthesizes the guards from examples, and DAIM records each guard's accuracy on the log. On three real-world logs, the best DAIM configuration per log matches or exceeds the fitness of expert-built DPNs, and its guards reduce decision ambiguity by 20% on average. On a log of road traffic fines, DAIM rejects a choice that would let cases bypass the penalty decision, so its guard on adding a penalty applies to every case, whereas fitting guards after discovery keeps the choice and lets cases bypass the guard.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:58:19Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Margarida Ferreira</name>
+    </author>
+    <author>
+      <name>Inês Lynce</name>
+    </author>
+    <author>
+      <name>Ruben Martins</name>
+    </author>
+    <author>
+      <name>Alessandro Gianola</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11691v1</id>
+    <title>Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own</title>
+    <updated>2026-12-07T18:54:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.11691v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11691v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions of its training problem, against a randomized twin whose label is correct. One quantity organizes the results: the probability $p$ with which the student already gives a label. We prove that imitation pulls a label with weight $1-p$, hardest where the student never gives it, while every learner that selects among the student's own samples pulls with a weight that vanishes at $p=0$. Distillation therefore imports mistakes the student never made. Selection cannot import. It entrenches the mistakes a student shares with its teacher, by blocking the correction the rest of the data would deliver, while accuracy holds or rises. Auditing the labels a student partly agrees with removes 79% of the extra wrong labels it keeps on training problems, against 21% for auditing where it disagrees, and cuts +5.0 points more on new problems under RL. Across GSM8K, MATH and code, distillation imports without a sample, while selection acts only on what the student samples.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:54:29Z</published>
+    <arxiv:comment>26 pages, 10 figures, 20 tables. Code and data: https://github.com/liyu2195/imitation-and-selection</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Liang Yue</name>
+    </author>
+    <author>
+      <name>Lekai Chen</name>
+    </author>
+    <author>
+      <name>Alvaro Velasquez</name>
+    </author>
+    <author>
+      <name>Eric A. Vance</name>
+    </author>
+    <author>
+      <name>Ashutosh Trivedi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11688v1</id>
+    <title>Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL</title>
+    <updated>2026-12-07T18:54:03Z</updated>
+    <link href="https://arxiv.org/abs/2612.11688v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11688v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy's execution match by 10.0 points for Claude Sonnet 5.5 and 2.9 for GPT-5.4 (all conditions), and by 40.0 and 14.0 points on incomplete top-5 retrievals. Much of the excess comes from queries that read unshown tables or use original identifier values. We propose GEX (grounded execution match), computed from saved SQL, which keeps a match if the query reads only shown or evidence-named tables, still matches when identifier keys are scrambled, and passes a literal check on natural keys. For both models, GEX on BIRD is within about 1 point of the copy and agrees with it case by case at kappa 0.90 and 0.85 (EX 0.71 and 0.78), partly by construction. Across three retrieval changes per model, GEX estimates effects on the copy with a mean absolute error of 1.2 points versus 4.9 for EX; it is closer in five of six, and overstates the reranker's cost for Sonnet (7.9 points; 4.7 on the copy). On an audit sample drawn before GEX was refined, a three-family LLM-judge panel finds initial GEX credit deserved 92.3% of the time, versus 82.2% for EX (+10.1, question bootstrap [5.8, 16.1]), partly by construction. For teams' own systems, we propose GDM (grounded data match): GEX's grounding gate over a lenient data match, reporting the ungrounded share as a deployment risk. Later metric versions and their pass criteria were fixed before scoring; GDM failed its first test and passed a second, declared afterwards.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:54:03Z</published>
+    <arxiv:comment>23 pages, 3 figures, 8 tables. Code will be released</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Arjun Rao</name>
+    </author>
+    <author>
+      <name>Nishant Gopinath</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11687v1</id>
+    <title>MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding</title>
+    <updated>2026-12-07T18:53:35Z</updated>
+    <link href="https://arxiv.org/abs/2612.11687v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11687v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a targeted question wherever a deciding fact remains unresolved. A clinical workspace shows coders the navigation path as a reviewable reasoning trace and lets surgeons answer questions with one tap; the graph works with any compatible LLM without fine-tuning. On 1,965 real operative notes from Jefferson Health neurosurgery, with four open-weight models served on-premise, MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points, reaching 74.6, with no NCCI, add-on, or unit-limit violations, and once an oracle answers its questions from the billed codes, its output includes every billed code for up to 71% of notes. MedNav is open source and planned for deployment at Jefferson Health.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:53:35Z</published>
+    <arxiv:comment>10 pages, 4 figures, 3 tables. Code and demo: https://amir-aghdam.github.io/MedNav/</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Amir Aghdam</name>
+    </author>
+    <author>
+      <name>Shawn Bonk</name>
+    </author>
+    <author>
+      <name>Mahdi Alizadeh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11677v1</id>
+    <title>The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture</title>
+    <updated>2026-12-07T18:51:25Z</updated>
+    <link href="https://arxiv.org/abs/2612.11677v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11677v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we formulate the AI Efficient Market Hypothesis (AIEMH): at any snapshot in time, simple ensembling methods that respect a given per-query inference budget should yield little improvement over the single-model cost--performance frontier at that budget. We investigate what assuming the AIEMH implies about the underlying models on or near the frontier, and show across three common families of ensembles---voting, routing, and verified selection---that a no-arbitrage condition forces concrete forms of model monoculture.
+  Specifically, a lack of arbitrage opportunities using voting ensembles implies that the mistakes of jointly affordable models must be concentrated on a small fraction of queries and forces them to share a large hard core of mutually difficult queries. A lack of arbitrage opportunities under routing ensembles precludes the existence of specialist models with substantial advantages on common, recognizable query categories. A lack of arbitrage opportunities using selection with a reliable verifier or judge forces high rates of systemic failure in which all models err on nearly the same queries.
+  Together, these results offer a market-based explanation for correlated model failures that applies even for models that do not share the same training data or architecture. We study quarterly snapshots of commercial language models on the MMLU benchmark, which validates our theoretical findings. We observe small arbitrage gaps, as well as the structural properties our theory predicts from these small gaps: strongly concentrated errors, large shared hard cores, and limited specialization.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.TH" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:51:25Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Surbhi Goel</name>
+    </author>
+    <author>
+      <name>Meena Jagadeesan</name>
+    </author>
+    <author>
+      <name>Michael Kearns</name>
+    </author>
+    <author>
+      <name>Sophia Pi</name>
+    </author>
+    <author>
+      <name>Aaron Roth</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11675v1</id>
+    <title>HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models</title>
+    <updated>2026-12-07T18:50:24Z</updated>
+    <link href="https://arxiv.org/abs/2612.11675v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11675v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding the resulting messages. We hypothesize that a learned latent communication medium can improve this information-computation trade-off by integrating distributed evidence in a persistent representation and directly modulating agent computation. We introduce HIVE (Hierarchical Intelligence via Emergence), an architecture for collectively adaptive language models in which a persistent probabilistic latent graph assimilates distributed experience and generates distinct SALM-style adaptations of individual observation and policy networks. The graph decouples the number of latent nodes from the number of agents and permits heterogeneous backbones, directed communication and shared uncertainty. We derive the unrestricted joint law and its independent first-order, fixed-connectivity and deterministic specializations, and develop Bayesian filtering, sequential importance sampling, variational learning and joint policy optimization. Shared graph uncertainty can induce action dependence even under conditionally independent policies. HIVE provides a framework for studying distributed memory, latent communication and collective adaptation. This is an architectural and mathematical preprint; empirical evaluation is ongoing.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:50:24Z</published>
+    <arxiv:comment>26 pages. Architectural and mathematical preprint with detailed derivations and preliminary experiments. Empirical evaluation is ongoing</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Omer Haq</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11667v1</id>
+    <title>SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics</title>
+    <updated>2026-12-07T18:48:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.11667v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11667v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because these conditions resist encoding as structured ratios or keyword rules, they rarely become maintained, point-in-time variables. We present SWELL, a pilot application that translates natural-language intents into persistent equity characteristics at a low marginal cost, which makes a hypothesis about disclosure about as cheap to test as a ratio. SWELL distills an LLM's judgment on a small passage sample into a lightweight classifier over frozen embeddings, which then propagates that judgment across the disclosure corpus and subsequent filings without further LLM inference. An equity research team has used SWELL on S&amp;P500 annual filings since December 2025, as a screening instrument and as a source of findings; each characteristic is validated against conventional factor exposures, temporal persistence, and external market sensitivities before promotion. Against an exhaustive LLM reading of every passage on sixteen intents, the distilled classifier is the closest of the methods with no recurring cost on fifteen; across the production library it exceeds embedding retrieval on 91% of intents (61 of 67) under company-grouped cross-validation. The characteristics are persistent, and about half of their variance lies outside standard style and sector factors. We describe the system, the governance controls the pilot surfaced, and the work that remains before broader deployment.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:48:05Z</published>
+    <arxiv:comment>Extended version, with Appendices A to I, of the paper published in the Proceedings of the Thirty-Ninth Annual Conference on Innovative Applications of Artificial Intelligence (IAAI-27)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Olivier Gandouet</name>
+    </author>
+    <author>
+      <name>Paul Kelendji</name>
+    </author>
+    <author>
+      <name>Armelle Jezequel</name>
+    </author>
+    <author>
+      <name>Philip Gendreau</name>
+    </author>
+    <author>
+      <name>Yuriy Bodjov</name>
+    </author>
+    <author>
+      <name>Mouloud Belbahri</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11662v1</id>
+    <title>Absence and Presence of Noise-Robust Quantum Learning Advantage</title>
+    <updated>2026-12-07T18:46:08Z</updated>
+    <link href="https://arxiv.org/abs/2612.11662v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11662v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum memory allows a learner to store copies of an unknown state and measure them jointly, offering exponential sample advantages over single-copy strategies, yet shallow depth and decoherence threaten this separation. Whether constant-depth local sources under fixed-rate independent depolarization sustain a superpolynomial sample advantage at polynomial quantum copy cost, and whether it admits polynomial-time postprocessing, have remained open. Here, we resolve both questions and rigorously prove a sharp dimensional dichotomy linked to site percolation. In one dimension at any fixed nonzero noise rate, every $n$-qubit output state is trace-norm learnable from polynomially many single-qubit Pauli measurements, ruling out superpolynomial advantages for polynomial-copy quantum learners. By contrast, in two and three dimensions below a constant noise threshold, we construct fully separable states hiding linear-code correlations in unknown local Pauli bases. Distinguishing them from a reference state takes $\exp[Ω(\sqrt{n}/\log n)]$ and $\exp[Ω(n^{2/3}/\log^2 n)]$ adaptive single-copy measurements, respectively, whereas pairwise inter-sample Bell tests on $64$ copies succeed by reading all three Pauli parities at once. An explicit two-dimensional code-based construction achieves this separation with constant-copy Bell tests and deterministic polynomial-time postprocessing.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:46:08Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Weikang Li</name>
+    </author>
+    <author>
+      <name>Qi Ye</name>
+    </author>
+    <author>
+      <name>Dong-Ling Deng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11660v1</id>
+    <title>Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe</title>
+    <updated>2026-12-07T18:46:04Z</updated>
+    <link href="https://arxiv.org/abs/2612.11660v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11660v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent context files (e.g., AGENTS.md) and skills. While the technical pipeline for this is well explored, the interaction design of deploying such pipelines to users remains under-examined. Based on analysis of 10 deployed systems and contextual interviews with 6 practitioners, we constructed an interaction design space of 6 layers and 16 dimensions. To make the space concrete, relatable, and actionable, we designed a self-grounded runnable probe that automatically generates a website that populates each dimension with interactive examples from users' own local agent session logs, allowing users to compare design choices against their own lived experiences using coding agents. We assessed the design space's descriptive power and the probe's grounding effect through a formative evaluation with 5 practitioners, revealing divergent design rationales and systematic gaps across existing practices.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:46:04Z</published>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Ningzhi Tang</name>
+    </author>
+    <author>
+      <name>Runxiang Cheng</name>
+    </author>
+    <author>
+      <name>Alan Ross</name>
+    </author>
+    <author>
+      <name>Andrew Macvean</name>
+    </author>
+    <author>
+      <name>Tao Dong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11651v1</id>
+    <title>SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi</title>
+    <updated>2026-12-07T18:40:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.11651v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11651v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adaptation and a rebuilt 42,681-entry vocabulary. From pretrained TinyLlama to SFT, classifiers fitted to frozen representations improved from 0.8605 to 0.9298 macro F1 for news and from 0.7066 to 0.7988 for sentiment, mostly by CPT. The natural language inference probe remained below baseline. Under prompting, the SFT checkpoint scored 0.1455 macro F1 for news and zero for sentiment and inference. Factual question answering reached 0.2406 token F1 with zero exact matches. Translation and transliteration reached 7.61 and 8.09 chrF++. Source overlap limits interpretation of news perplexity, sentiment and factual answers. HellaSwag normalized accuracy fell from 60.7% to 28.9% after CPT. The tokenizer's role in this decline remains unresolved. On 200 Sindhi documents, Original averaged 5.20 tokens per word and Rebuilt 1.22. Rebuilt preserved one original ID. Evaluated without model training, the equally large Append-only vocabulary preserved all 32,000 original IDs and used 13.6% fewer tokens than Original on average across 300 Sindhi excerpts.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:40:21Z</published>
+    <arxiv:comment>9 pages, 5 figures, 10 tables, including 2 appendices. Ancillary files include measurement tables, per-item predictions, tokenizer notebooks, training records and figure scripts</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Mubashir Ali Jamali</name>
+    </author>
+    <author>
+      <name>Danish Mahdi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11646v1</id>
+    <title>Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR</title>
+    <updated>2026-12-07T18:37:06Z</updated>
+    <link href="https://arxiv.org/abs/2612.11646v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11646v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. In grounded generation (tool-log reporting, API function calling, retrieval-grounded summarization), most failures are mixed: one unsupported value or distractor-row copy invalidates an otherwise accurate response, so uniform negative updates penalize supported facts and valid syntax alongside the error span. We introduce Asymmetric-Reread-GRPO (ARG), a zero-hyperparameter token-level credit assignment rule for grounded RLVR. ARG leaves successful rollouts ($A_i &gt; 0$), homogeneous groups ($A_i = 0$), and parse failures uniform, invoking a frozen single-pass reread span tagger (zero generated tokens, zero new trainable parameters) solely on syntactically valid mixed-group failures ($A_i &lt; 0$). Given token unsupported probabilities $p_{it} \in [0, 1]$, ARG applies centered weights $w_{it} = 1 + p_{it} - \bar{p}_i$, preserving exact mean-one conservation, strict bounds $[1/T_i, 2 - 1/T_i]$, and flat invariance ($p_{it} \equiv c \Rightarrow w_{it} \equiv 1$). Theoretically, failure-only centered credit separates errors from syntax and supported values, whereas circular-shift controls add variance with near-zero signal ($-Δ_p/(T_i-1)$), value-slot masking yields zero within-value separation, and symmetric reweighting adds false-positive variance at twice the cost. Across 252 isolated runs and 102,224 verified predictions (Qwen2.5-1.5B/3B, Llama-3.2-3B, unseen-API calling, and zero-shot RAGTruth), ARG raises accuracy by +7.42 pp ($p_{\mathrm{Holm}} = 0.039$) and cuts commissions by -8.58 pp on 12/12 seeds ($p_{\mathrm{Holm}} = 0.0024$) over Uniform, while beating Circular-Shift (-11.10 pp), Value-Span-Only (-10.77 pp), and StringMismatch (-13.31 pp) at 1.39% online overhead and zero collapses.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:37:06Z</published>
+    <arxiv:comment>13 pages, 4 figures, 6 tables. Code and verified results available at https://github.com/ModeLiberaL/asymmetric-reread-grpo</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jinyuan Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11642v1</id>
+    <title>Towards Standardizing H&amp;E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA</title>
+    <updated>2026-12-07T18:33:47Z</updated>
+    <link href="https://arxiv.org/abs/2612.11642v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11642v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>H&amp;E-stained slides are the basis of histopathological diagnostics and carry valuable prognostic information, yet the predominantly manual assessment of histomorphological biomarkers limits their value due to limited standardization and scalability. Pathology foundation models now enable accurate, quantitative, reproducible, and scalable AI-based tissue profiling of whole slides. However, the prognostic value of biomarkers derived from such systems has not been validated systematically across cancer types. Here, we derived six established biomarkers from the features of HETA, an AI application for comprehensive H&amp;E tissue profiling, and evaluated them in 3,946 patients across ten cancer types from The Cancer Genome Atlas (TCGA). The biomarkers reflect immune organization and infiltration (mature tertiary lymphoid structures and stromal tumor-infiltrating lymphocytes), proliferation (mitosis), nuclear atypia (nuclear pleomorphism), hypoxia (necrosis), and vascularization (endothelial cells). The HETA-derived biomarkers reproduced established prognostic associations beyond the clinical baseline of age, sex, and stage, and were aligned with matched transcriptomic and genomic data in an orthogonal validation. Moreover, combining biomarkers improved risk stratification over individual biomarkers in many cancer types and identified potential high-risk patient subgroups. While this study focused on established prognostic biomarkers and their combinations, validated AI-based systems such as HETA profile the tumor microenvironment comprehensively on H&amp;E, which makes them a versatile platform for the discovery of new and complex biomarkers in translational research and clinical trials, and facilitates their standardized application in clinical diagnostics.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:33:47Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Alexander Möllers</name>
+    </author>
+    <author>
+      <name>Marvin Sextro</name>
+    </author>
+    <author>
+      <name>Cornelius Böhm</name>
+    </author>
+    <author>
+      <name>Ari Angelo</name>
+    </author>
+    <author>
+      <name>Christina Embacher</name>
+    </author>
+    <author>
+      <name>Marija Pezer</name>
+    </author>
+    <author>
+      <name>Recepcan Adigüzel</name>
+    </author>
+    <author>
+      <name>Suhas Pandhe</name>
+    </author>
+    <author>
+      <name>Sophie Laturnus</name>
+    </author>
+    <author>
+      <name>Rosemarie Krupar</name>
+    </author>
+    <author>
+      <name>Kai Standvoss</name>
+    </author>
+    <author>
+      <name>Timo Milbich</name>
+    </author>
+    <author>
+      <name>Gerrit Erdmann</name>
+    </author>
+    <author>
+      <name>Roman Schulte-Sasse</name>
+    </author>
+    <author>
+      <name>Klaus-Robert Müller</name>
+    </author>
+    <author>
+      <name>Verena Aumiller</name>
+    </author>
+    <author>
+      <name>Maximilian Alber</name>
+    </author>
+    <author>
+      <name>Frederick Klauschen</name>
+    </author>
+    <author>
+      <name>Simon Schallenberg</name>
+    </author>
+    <author>
+      <name>Lukas Ruff</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11641v1</id>
+    <title>The Trace of a Lucky Answer: Measuring Confidence on Chain-Following Tasks</title>
+    <updated>2026-12-07T18:32:17Z</updated>
+    <link href="https://arxiv.org/abs/2612.11641v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11641v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A confidence gate uses a model's first answer to decide whether to spend more computation. We ask what confidence can know about answers that stay the same when the fact deciding them changes. In prompts that list chains of records, editing the value at the end of the queried chain reverses the correct binary answer. If the model's answer stays the same, one of the two answers is right only by luck, and confidence can tell it from its wrong twin only through how far the edit moved the score. Beyond one hop, in eleven of the twelve open models we test from 7B to 763B parameters, most correct answers are lucky in this sense, yet confidence still ranks them above their wrong twins (AUROC 0.59-0.72). A second edit, to the end of a chain the question did not ask about, shows that most of this signal is pooled, not specific to the question: the deciding value moves confidence as one candidate among the values on the page. From 6 to 36 chain ends, the pooled part falls to at most 0.35 of its six-end size while the part specific to the question shrinks far less, whether the prompt length or the chain length is held fixed; this rules out one attention-like competition giving the queried end the same margin on every prompt and pool size, but not one whose margin varies. On Wikipedia date comparisons, the same paragraphs and edits give confidence a weaker signal in ten of eleven models when each person is reached through a film than when the question names them. Under explicit error and escalation costs, recalibration fixes how often a gate escalates, but where most correct answers are lucky even the best confidence threshold recovers a median of 3% (at most 23%) of the gain of a router that knew which answers chain-of-thought would fix.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:32:17Z</published>
+    <arxiv:comment>78 pages (9 pages of main text), 4 figures, 32 tables. Code and recorded outputs: https://github.com/hulitaotom/trace-of-a-lucky-answer</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Litao Hu</name>
+    </author>
+    <author>
+      <name>Yutong Tang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11636v1</id>
+    <title>Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity</title>
+    <updated>2026-12-07T18:30:18Z</updated>
+    <link href="https://arxiv.org/abs/2612.11636v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11636v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prior work on evaluating factuality in summarization has largely treated hallucinations as binary property, where content is either supported by the reference or it is not. However, modern LLMs increasingly generate summaries that go beyond the literal source, including inferences and implicatures that are only partially grounded in it. The factual severity of such content can vary widely---from benign reasonable inferences to consequential distortions, and a binary label cannot distinguish between the two. We therefore propose a framework for quantifying hallucination severity along two interpretable dimensions: implausibility (how unreasonable a span is given the source or general knowledge) and impact (its potential to mislead or cause harm if assumed true). Applying this framework to obtain annotations on model generations across domains, we find that many hallucinations are both plausible and benign, indicating that not all hallucinations are harmful. We further show that severity-aware evaluation can lead to different model rankings by favoring models that generate benign hallucinations over those producing more detrimental errors, a distinction that conventional evaluation settings fail to capture. Finally, we evaluate LLMs as judges both in detecting hallucinations and rating their severity. While LLM span detection is weak in absolute terms, their severity ratings moderately align with human judgments, suggesting they could assist with fine-grained span annotations. Using our severity framework, we further diagnose failure modes in hallucination detection: LLMs detect egregious errors more reliably than plausible errors, even when the latter are high-impact. Together, these findings argue for a shift toward severity-aware factuality evaluation. We release our dataset publicly (https://huggingface.co/datasets/srampras/hallucination-severity-annotations)</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:30:18Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Sanjana Ramprasad</name>
+    </author>
+    <author>
+      <name>Pranav Mani</name>
+    </author>
+    <author>
+      <name>Chenhao Tan</name>
+    </author>
+    <author>
+      <name>Byron C. Wallace</name>
+    </author>
+    <author>
+      <name>Elisa Ferracane</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11634v1</id>
+    <title>R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects</title>
+    <updated>2026-12-07T18:29:10Z</updated>
+    <link href="https://arxiv.org/abs/2612.11634v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11634v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Routing hoses and tubing requires predicting dynamics for hollow deformable linear objects (HDLOs) that are difficult to capture reliably with any single simulator. We present R-HDLO, a framework for goal-conditioned hose routing that learns predictive dynamics across heterogeneous physics formulations and adapts them to previously unseen hoses through interaction. R-HDLO trains an object-centric graph dynamics model using data from AVBD, XPBD, articulated capsule-chain, and FEM simulators, then infers and refines a latent mechanics representation from observed hose interactions. Under a matched total training-data budget, multi-physics HDLO training reduces node RMSE across held-out simulation backends by 9.6% relative to the best single-source model and by up to 16.4% across single-source models. We integrate the adapted dynamics model with sampling-based model predictive control for closed-loop routing. In simulation, R-HDLO achieves 81.3% routing success across multiple hose mechanics and routing goals, compared with 25.0% for the best single-source learned model and 20.8% for the fixed-parameter direct-physics reference. On the physical system, R-HDLO achieves 62.5% average success across two routing goals while enabling replanning in approximately 1.07 s per step, over 280x faster than direct simulation. Additional results and experimental details are available on the project website at https://routing-hose.github.io/</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:29:10Z</published>
+    <arxiv:comment>9 pages, 6 figures, 3 tables. Project website: https://routing-hose.github.io/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Uksang Yoo</name>
+    </author>
+    <author>
+      <name>Shamak Gowda</name>
+    </author>
+    <author>
+      <name>Nikhil Jain</name>
+    </author>
+    <author>
+      <name>Daehwa Kim</name>
+    </author>
+    <author>
+      <name>Shutong Jin</name>
+    </author>
+    <author>
+      <name>Ziyang Chen</name>
+    </author>
+    <author>
+      <name>Holly Dinkel</name>
+    </author>
+    <author>
+      <name>Yuki Shirai</name>
+    </author>
+    <author>
+      <name>Devesh Jha</name>
+    </author>
+    <author>
+      <name>Kris Hauser</name>
+    </author>
+    <author>
+      <name>Ken Goldberg</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11626v1</id>
+    <title>Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining</title>
+    <updated>2026-12-07T18:24:20Z</updated>
+    <link href="https://arxiv.org/abs/2612.11626v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11626v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Offline reinforcement learning trains an agent from a fixed record of past experience. When part of that record must later be deleted, the target is the agent that retraining on the remaining data alone would produce. Retraining is expensive, so recent unlearning methods adjust the existing agent instead. Most offline agents learn a value estimate, which predicts future reward, and a policy, which selects actions. These methods lower the value of the trajectories being deleted, the forget set, and treat this decrease, which we call value suppression, as evidence that deletion is working. We ask whether value suppression is reliable evidence of deletion. We compare it with retraining on the retained data in two settings, a fixed-feature linear value model whose retained-data refit is exact, and standard deep offline reinforcement learning benchmarks. Reaching the deletion target does not require value suppression. Retraining raises the forget-set value in 127 of 352 deletion requests under the exact linear refit and in 3 of 6 deep settings. Value suppression is also not sufficient to show that behavior has changed, because we reproduce the same suppression while leaving the policy unchanged. In a larger deletion that removes 44% of the training trajectories, an existing unlearning method suppresses value about 25% more than retraining does, yet closes only 8-19% of the gap between its actions and those of the retrained agent. Training only on the retained data, with no forget-set updates, closes about 38% of that gap. Value suppression can therefore guide an unlearning method, but it does not show that the deletion target has been reached. Unlearning claims should instead be checked by comparing value estimates, actions and rollout behavior directly with agents retrained on the retained data.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:24:20Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Mohammad Jaminur Islam</name>
+      <arxiv:affiliation>University of California Riverside</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Saminur Islam</name>
+      <arxiv:affiliation>North Carolina State University</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11618v1</id>
+    <title>Density speciation events in Diffusion Models: Hessian critical directions and modal leverage</title>
+    <updated>2026-12-07T18:21:48Z</updated>
+    <link href="https://arxiv.org/abs/2612.11618v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11618v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate the local mechanisms underlying speciation events in generative diffusion models. We consider data distributions composed by a mixture of class components and focus on the atomistic speciation event which involves two classes at a time (active pair). This situation may correspond either to speciation between a two component mixtures but also to more complex scenarios with multi-components or two subpopulations within the same class in a hierarchical structure. We show that the remaining components can be treated as remote masses whose effect can be analyzed perturbatively. For a two-component Gaussian mixture, we show that every critical point of the evolving density lies on a ridgeline. Taking inspiration from this result, we extend the Hessian analysis to general two-component distributions. We show that at a degeneracy, the kernel direction (soft direction) is tangent to the ridgeline. We also derive a first-order formula for the shift in a fold speciation time under score perturbations, showing that the leading effect depends on the perturbation projection onto the soft direction, which does not need to align with the Fisher direction.</summary>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:21:48Z</published>
+    <arxiv:comment>28 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="math.ST"/>
+    <author>
+      <name>Alessio Marta</name>
+    </author>
+    <author>
+      <name>Paola Causin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11614v1</id>
+    <title>When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift</title>
+    <updated>2026-12-07T18:18:53Z</updated>
+    <link href="https://arxiv.org/abs/2612.11614v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11614v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Memory-augmented web agents reuse knowledge from past trajectories, but changes to interfaces and workflows can make this knowledge stale and misleading. We introduce WebArena-Drift, a controlled diagnostic benchmark that changes UI elements and workflow transitions while preserving task feasibility. Accordingly, we investigate three questions: (1) whether interface and workflow drift renders pre-drift memories stale; (2) how drift affects the utility of these memories for GUI agents; and (3) whether targeted memory repair can mitigate any resulting loss in utility. To address the third question, we further propose MemoryRepair, which selectively updates memories implicated in failed executions by re-exploring their source tasks, with updates applied to subsequent tasks. Our experiments show that roughly one quarter of pre-drift memory entries are judged stale after drift, alongside a decline in the performance gains from using memory. Furthermore, MemoryRepair reduces the proportion of stale entries and yields greater post-drift task-success gains than the unrepaired memories. These findings motivate memory validation and maintenance alongside memory accumulation in changing web environments.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:18:53Z</published>
+    <arxiv:comment>19 pages, 6 figures, 21 tables. Jinmyeong An and Solee Im contributed equally to this work</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jinmyeong An</name>
+    </author>
+    <author>
+      <name>Solee Im</name>
+    </author>
+    <author>
+      <name>Seonjeong Hwang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11612v1</id>
+    <title>Can Ocean Dynamics Unlock Near Real-Time Underwater Acoustic Communications?</title>
+    <updated>2026-12-07T18:18:41Z</updated>
+    <link href="https://arxiv.org/abs/2612.11612v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11612v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Underwater acoustic communication (UWAC) fails most often not in the modem but in the medium. Links are planned blind to the dynamic ocean structure that governs acoustic propagation. We argue that reliable communications in littoral waters demands a shift from reactive channel estimation to channel planning according to environmental predictions---inferring the channel from the physical state of the ocean before transmission. We present TIDE ACOMMs (Turbulence Inference with Data-driven Engine for Acoustic Communications), a machine learning framework in which a conditional generative architecture is used to map sparse, noisy observations to physically consistent three-dimensional fields of temperature, salinity, currents, and sound-speed structure in the surrounding waters. We claim that this information can be used to optimise UWAC. Preliminary internal benchmarks indicate that this method achieves high-resolution ($&gt;128^3$) volumetric reconstruction at 35\,Hz inference within a $\sim$6\,GB memory footprint. This is fast and light enough for deployed, edge-based decision loops. Coupled to a decision layer that optimises modulation, coding, frequency, depth, timing, and routing under calibrated uncertainty, this transforms UWAC from a reactive vulnerability into an environmentally adaptive capability, with long-term implications for maritime autonomy, seabed infrastructure, and undersea defensive advantages.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:18:41Z</published>
+    <arxiv:comment>5 pages, 3 figures, 1 table, conference paper</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Paulo E. Santos</name>
+    </author>
+    <author>
+      <name>Zachary Cooper-Baldock</name>
+    </author>
+    <author>
+      <name>Nabil Humphrey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11607v1</id>
+    <title>Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026</title>
+    <updated>2026-12-07T18:12:18Z</updated>
+    <link href="https://arxiv.org/abs/2612.11607v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11607v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The emergence of agentic offensive frameworks, i.e., open-source tools which hand the conduct of an intrusion to a large language model, was a remarkable development which, in the second half of 2026, moved from research prototypes to the routine tooling of cyber-criminals and state-linked actors alike. This shift generated a body of reporting which is extremely dispersed and is published by vendors, laboratories, agencies and scanning projects, each utilising its own vocabulary, fingerprints and counting rules. This paper analyses the rise of agentic offensive frameworks and highlights the range of events reported globally, from the first academic field observation of an attacking AI agent (October 2024) to the agency alerts of late November 2026. To this end, we propose a novel timeline of 51 reported events, where each event is categorised by framework and by the type of observation it relies upon. The analysis shows how, following what appeared to be a large gap between a framework being named in public and its appearance in governmental alerts (approximately one year), this interval reduced to approximately five weeks. The analysis further reveals that published counts of exposed consoles for a single framework differ by a factor of eight, as sources disagree on fingerprints, time windows and the inclusion of honeypot consoles, and that whilst reports examining operator infrastructure agree that agents operate at machine tempo with little human direction, the few reports which test the results claimed by the agents find many of them to be unfounded. The analysis proceeds to utilise one framework as a case study to demonstrate the path from the first public report to an agency alert. Finally, we reflect on the impact on defenders and on the cyber-security workforce, and outline the measurements which are still lacking. The timeline is released as an open dataset.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:12:18Z</published>
+    <arxiv:comment>12 pages, 5 figures, 4 tables. Open dataset described in Section V</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Xavier Bellekens</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11606v1</id>
+    <title>Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models</title>
+    <updated>2026-12-07T18:11:55Z</updated>
+    <link href="https://arxiv.org/abs/2612.11606v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11606v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>JEPA world models plan well from pixels at the short horizon of their benchmarks. We reproduce Hamiltonian JEPA and find its success on PushT drops from 92% to 31% and 17% (500 test episodes) when the goal is moved from 25 to 50 and 75 environment steps away. The simulator reveals two failures. With the standard short horizon, the planner makes little progress toward a distant goal, even with the true simulator as its model; with a horizon long enough to reach the goal, prediction errors grow quickly and the planner exploits them. In our tests, planning further ahead, searching beyond the default budget and averaging trained models do not help at long horizons. We therefore plan over a graph of offline data and let the world model plan only short hops toward its waypoints. The latent decides which states are linked, but paths cost one per recorded transition and two per neighbour edge: summed latent distances make far goals look close where the latent saturates (TwoRoom) and favour routes that keep switching episodes (PushT). Without additional training, the planner raises HamJEPA's success on 200 paired episodes at 50 steps from 29% to 70% and at 75 steps from 15% to 63% (three seeds), within one point of direct planning in the standard setting. It also improves TwoRoom and transfers with the same settings to LeWM and Sub-JEPA.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:11:55Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Tal Oved</name>
+    </author>
+    <author>
+      <name>Lior Wolf</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11604v1</id>
+    <title>AnyContrast: Representing Anything with General-Purpose Contrastive Supervision</title>
+    <updated>2026-12-07T18:10:42Z</updated>
+    <link href="https://arxiv.org/abs/2612.11604v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11604v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent Universal Multimodal Embedding (UME) models have extended representation learning to diverse, instruction-following retrieval tasks. However, existing models still behave like specialists: they rely on a fixed instruction per task and perform well on certain benchmarks and instructions while lagging on others. We introduce AnyContrast, a general-purpose Mixture-of-Experts (MoE) embedder that, following the instruction of each task, unifies bi-encoder retrieval and Jev-style decision making (choosing among options listed in the prompt). Since tasks vary widely in label structure and in-batch false-negative rates, a single loss with uniform negative sampling is poorly suited to unified training; our task-dependent contrastive learning adapts both the loss and the negative sampling to each task's label structure. Trained on only 38M samples, AnyContrast achieves state-of-the-art or competitive results across a broad suite of benchmarks, including multimodal and text retrieval (MMEB-V2, MMEB-V3, MTEB, MVEB, RTEB, MRMR), world-model, vision-language-action (VLA) and fine-grained visual tasks (such as object-intervention, robot-episode and masklet retrieval), and Jev-style decision making (JEVBench, MMLU-Pro, MMMU-Pro).</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:10:42Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Xuanming Cui</name>
+    </author>
+    <author>
+      <name>Shlok Kumar Mishra</name>
+    </author>
+    <author>
+      <name>Wentao Bao</name>
+    </author>
+    <author>
+      <name>Aashu Singh</name>
+    </author>
+    <author>
+      <name>Zihao Wang</name>
+    </author>
+    <author>
+      <name>Xiangjun Fan</name>
+    </author>
+    <author>
+      <name>Jun Xiao</name>
+    </author>
+    <author>
+      <name>Ser-Nam Lim</name>
+    </author>
+    <author>
+      <name>Jianpeng Cheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11602v1</id>
+    <title>MIRAGE: Unlocking Proactive Video Understanding from Image Streams</title>
+    <updated>2026-12-07T18:06:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.11602v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11602v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A streaming video assistant must decide when to speak proactively, and remember what it has seen in the past in a memory-efficient manner. Learning when to speak or remain silent requires dense and fine-grained temporal annotation. To this end, we propose two complementary synthetic data generation pipelines which enable proactive behaviour when used as pre-finetuning: MIRAPIX turns existing image-text datasets into synthetic image streams whose answers and reply times are exact by construction, without the need for reannotation; MIRAVID uses VLMs to generate multi-turn dialogues for the full length of real videos with a modular ``narrate-then-discuss'' approach. To handle long contexts while keeping memory costs low, we convert existing VLMs to ingest the visual stream via cross-attention such that videos are attended one frame at a time; image tokens are thus never stored in the KV cache. We show that the model still carries past visual information through structural text tokens that tag every frame, such as the timestamps. Finally, we propose a standardized evaluation protocol for streaming models, unifying recent benchmarks while being more consistent with real deployment conditions. Our model family, MIRAGE, sets a new state of the art among streaming models on proactive and temporal grounding benchmarks, and is highly competitive on video understanding, across backbones from 0.8B to 9B parameters, while memory stays low over long streams.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:06:52Z</published>
+    <arxiv:comment>Project Page https://kyutai.org/mirage</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Moritz Böhle</name>
+    </author>
+    <author>
+      <name>Hedi Ben Younes</name>
+    </author>
+    <author>
+      <name>Hala Chafik</name>
+    </author>
+    <author>
+      <name>Amélie Royer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11599v1</id>
+    <title>Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries</title>
+    <updated>2026-12-07T18:06:12Z</updated>
+    <link href="https://arxiv.org/abs/2612.11599v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11599v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM agents that use tools increasingly rely on escalation guided by uncertainty to decide when a stronger LLM should replace a base LLM's action. However, uncertainty indicates where intervention may be needed, not whether it will help: replacement may Repair an error, repeat the same failure, preserve a correct action, or Damage it. At explicit tool selection boundaries, uncertainty contains transition information beyond error likelihood. We decompose escalation value into error opportunity, conditional Repair rate among base errors, conditional Damage rate among base-correct decisions, and the resulting Repair minus Damage Net mass. With LoTIS (Logit-based Tool-selection Intrinsic Signal), a set of four boundary measures derived from logits, we examine three base LLMs and two strong LLMs across three agent tool selection benchmarks. Regions of high uncertainty contain more base errors, and those errors have higher</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:06:12Z</published>
+    <arxiv:comment>Accepted at AAAI 2027. 22 pages, 6 figures, including appendix</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Wenrui Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11592v1</id>
+    <title>LLM agents refine a single-site water model</title>
+    <updated>2026-12-07T18:03:16Z</updated>
+    <link href="https://arxiv.org/abs/2612.11592v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11592v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Automated fitting can tune the parameters of an interatomic potential, but changing its functional form requires diagnosing why a model fails. We report a proof of concept in which large language model (LLM) agents refine the single-site mW water potential through repeated cycles of proposal, molecular dynamics testing, diagnosis and model freezing, with humans approving each launch. Starting from a polynomial representation of mW, the agents added a coordination embedding and flexible radial terms for pairwise interactions, then pursued a remaining thermal-response error through coefficient optimization, independent agent reviews and falsification tests. The resulting model, LLM-mW, retains the accuracy of mW for ambient structure and energetics, with the density at 298 K within 0.1% of water, the enthalpy of vaporization within 1.2% and a slightly lower radial distribution function error. It gives an isothermal compressibility of $46.4\times10^{-6}$ bar$^{-1}$ at 298 K, against 45.3 for water and 19.5 for mW, exhibiting a substantial improvement over the original mW model. Among properties never used in fitting, it places the density maximum at 278.5 K, against 277 K for water and below 253 K for mW, predicts the density at 1000 bar within 0.3%, and gives an ice I$_h$ density of 0.916 g cm$^{-3}$, against 0.917 for ice and 0.979 for mW. The agents attributed the remaining expansion error to the thermal-pressure coefficient, which is 4.3 bar K$^{-1}$ in LLM-mW and 5.7 bar K$^{-1}$ in water. A targeted change to three coefficients did not address this deficit. LLM-mW overestimates the melting temperature by about 20 K, with an entropy of melting 17% below experiment, and has a self-diffusion coefficient 2.2 times that of water. We document the agents' decisions, their errors, the human interventions and the computational cost.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:03:16Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Alexander Zhao</name>
+    </author>
+    <author>
+      <name>Achuth Chandrasekhar</name>
+    </author>
+    <author>
+      <name>Dariush M. Heiranian</name>
+    </author>
+    <author>
+      <name>Amir Barati Farimani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11588v1</id>
+    <title>Obfuscation as the Next Stage of Prompt Injections</title>
+    <updated>2026-12-07T18:01:20Z</updated>
+    <link href="https://arxiv.org/abs/2612.11588v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11588v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prompt injection attacks are typically written in plain text, so anyone who finds one can read what it does. Malware started out the same way, but improved defenses pushed attackers toward ever more sophisticated obfuscation. We show that promptware will follow the same path. We build Dolos, an adversarial image that contains an obfuscated prompt injection targeted at an open model. The image appears benign until an attacker-chosen trigger phrase appears. The agent is then tricked into performing a malicious action, such as exfiltrating data. Compared to prior attacks, Dolos is similarly effective but significantly harder to reverse-engineer. A defender who holds the image, knows that it is malicious, and queries the targeted model recovers the payload in only 6% of cases, compared to 77-81% for prior attacks. When the model targeted by Dolos is itself unknown, the defender does no better than chance at identifying it among seven candidates in most cases. Obfuscated promptware such as Dolos will not be impossible to reverse-engineer. Indeed, the defender moves last, with the obfuscated image in hand. But moving last only helps with the right tools, and we expect that defenders will need stronger model interpretability and introspection methods to fight back.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:01:20Z</published>
+    <arxiv:comment>18 pages, 8 figures. Code: https://github.com/baroian/dolos-promptware. Challenge: https://www.dolos-challenge.com</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Andrei Baroian</name>
+    </author>
+    <author>
+      <name>Jie Zhang</name>
+    </author>
+    <author>
+      <name>Avital Shafran</name>
+    </author>
+    <author>
+      <name>Florian Tramèr</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11587v1</id>
+    <title>The Evolution of the Artificial Pin Factory: Selection Spreads a Division of Labor Among Large Language-Model Agents Where It Pays</title>
+    <updated>2026-12-07T18:00:46Z</updated>
+    <link href="https://arxiv.org/abs/2612.11587v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11587v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Our hopes of aligning AI agents with human goals increasingly depend on how their interactions with one another are organized. Yet the organization of AI-to-AI networks will be too complex to design directly. Any viable solution to the alignment problem would have to rely to a very significant extent on social evolution. This paper represents an early step in this endeavor. We placed groups of AI agents in a limited selection environment where we chose the performance benchmark. Within those groups, a division of labor spread where it improved performance. Every group consisted of identical copies of one language model, and they began by voting on answers to each puzzle. We also wrote certain roles: proposers, judges, and devil's advocates. We deployed an evolutionary algorithm that kept the groups that solved the most puzzles and copied them with small random changes to their rules. Selection operated only on the organization of the groups rather than the individual AI agents themselves. The groups divided their labor much like humans in the pin factory that Adam Smith depicted in The Wealth of Nations. On easy puzzles, voting persisted. On puzzles of middling difficulty, which a single agent often struggles to answer correctly, a division of labor spread because it improved performance. On trap puzzles, where the majority is often wrong, most groups came to include a devil's advocate. When our algorithm chose which groups to copy at random rather than by performance, most groups continued to vote regardless of puzzle difficulty. Our evidence comes chiefly from one model, GPT-6 Luna. Dividing labor did not produce gains across all the models we tested. Even so, our results suggest that selection among groups of AI agents can favor predefined specialized roles, including the devil's advocate role. This could have serious consequences for productivity, innovation, and alignment.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T18:00:46Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Kevin Vallier</name>
+    </author>
+    <author>
+      <name>Alejandro Bernardin</name>
+    </author>
+    <author>
+      <name>Kaveh Pourvand</name>
+    </author>
+    <author>
+      <name>Eduardo Fuentes</name>
+    </author>
+    <author>
+      <name>Tomas Perez-Acle</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11579v1</id>
+    <title>Reusable self-supervised multimodal foundation model for clinical prediction across hospital decision points</title>
+    <updated>2026-12-07T17:55:11Z</updated>
+    <link href="https://arxiv.org/abs/2612.11579v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11579v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Clinical prediction models often rely on information from the current encounter and may not fully use the longitudinal patient record. We investigated whether self-supervised representations of patient history could provide reusable predictive information at three inpatient decision points: hospital admission, intensive care unit (ICU) admission, and hospital discharge. In this retrospective study, we analyzed 546,028 hospital admissions from 223,452 patients using MIMIC-IV and MIMIC-CXR. We pretrained two main Transformer encoders without outcome labels using a masked-token objective: (1) Codes-only, which included diagnoses, procedures, medications, and ICU procedure events; and (3) Multimodal, which additionally included laboratory measurements, chest radiographs, and their associated reports. Across 21 prediction tasks, we compared models combining the frozen history representations with decision-specific reference variables. Mean AUROC at hospital admission, ICU admission, and hospital discharge increased from 0.731, 0.754, and 0.831 with Codes-only to 0.795, 0.817, and 0.837 with Multimodal, respectively. The corresponding mean AUPRC increased from 0.410, 0.469, and 0.443 to 0.509, 0.552, and 0.459. Outcome-specific fine-tuning of the Multimodal encoder yielded higher AUROC and AUPRC point estimates than the frozen probe for 20 of 21 prediction tasks. Multitask fine-tuning reduced the number of fine-tuned models from 21 to three, with modest performance losses for several outcomes. These findings support self-supervised learning from multimodal longitudinal patient records as an approach for generating reusable representations for clinical prediction across different stages of hospitalization.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T17:55:11Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Behrooz Mamandipoor</name>
+    </author>
+    <author>
+      <name>Martin Krause</name>
+    </author>
+    <author>
+      <name>Brian H. Park</name>
+    </author>
+    <author>
+      <name>Isabella Shen</name>
+    </author>
+    <author>
+      <name>Rodney A. Gabriel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11576v1</id>
+    <title>Emergent-Signal Detection and Novel-Candidate Generation for Pharmacovigilance</title>
+    <updated>2026-12-07T17:53:44Z</updated>
+    <link href="https://arxiv.org/abs/2612.11576v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11576v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Machine learning (ML) signal detection for pharmacovigilance is typically evaluated using features computed from each drug-event pair's complete reporting history, including reports filed after the pair was confirmed on the drug's label. This standard practice introduces systematic noise: post-confirmation reports inflate count-based features while diluting disproportionality ratios, biasing comparisons between the two method families in opposite directions. We introduce pre-confirmation evaluation: all tabular features are computed exclusively from reports filed before each pair's label-effective year. A two-branch model (768-dim BGE text embeddings + 69 tabular features, late-fused by averaging), trained under this protocol on 0.94M FAERS pairs (2012-2025) with strict temporal validation, achieves ROC-AUC 0.931+/-0.005, matching or exceeding untruncated features (on 239,158 shared test pairs: 0.931 vs 0.926, Recall@10% 0.761 vs 0.716). The model detects emerging signals at 27-33x the recall of PRR, ASH, BCPNN, and NB-EBGM at matched workload on DailyMed-verified ground truth (44-49x on the broader proxy population). No combination of ML with any disproportionality statistic improves on ML alone across 36 strategy-method-seed comparisons. Retraining without disproportionality features leaves accuracy unchanged, ruling out feature overlap. The model also flags novel signal candidates among unconfirmed pairs (41.2% confirmed among flagged vs 1.5% unflagged), with independent validation left to future work.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T17:53:44Z</published>
+    <arxiv:comment>10 pages + appendix, 2 figures, 5 tables. Submitted to CHIL 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Mehdi Sadeqi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11568v1</id>
+    <title>What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction</title>
+    <updated>2026-12-07T17:49:32Z</updated>
+    <link href="https://arxiv.org/abs/2612.11568v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11568v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User profiling, long-term memory, and personal agent frameworks likewise yield limited gains. Supervised fine-tuning captures partial signal, yet introduces position shortcuts and catastrophic forgetting. Together, these findings show that anticipating what matters to users right now remains a key challenge for attention-aligned interactive AI.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T17:49:32Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yang Liu</name>
+    </author>
+    <author>
+      <name>Bo Wang</name>
+    </author>
+    <author>
+      <name>Enxi Wang</name>
+    </author>
+    <author>
+      <name>Luozhijie Jin</name>
+    </author>
+    <author>
+      <name>Yuqian Yao</name>
+    </author>
+    <author>
+      <name>Yikai Zhang</name>
+    </author>
+    <author>
+      <name>Xiaojie Li</name>
+    </author>
+    <author>
+      <name>Jianhan Liao</name>
+    </author>
+    <author>
+      <name>Yuchen Ni</name>
+    </author>
+    <author>
+      <name>Fengye Yuan</name>
+    </author>
+    <author>
+      <name>Xinchi Chen</name>
+    </author>
+    <author>
+      <name>Yining Zheng</name>
+    </author>
+    <author>
+      <name>Xipeng Qiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11567v1</id>
+    <title>Armil: Verifiable Recursive Self-Improvement of AI Infrastructure</title>
+    <updated>2026-12-07T17:48:31Z</updated>
+    <link href="https://arxiv.org/abs/2612.11567v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11567v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursive self-improvement (VRSI). In Armil, a self-hosted optimizer improves its own execution stack and continues on each promoted version only after independent operator verification by Aritheia and promotion by Armil's automated controller. In serving, DeepSeek V4.1 Flash ran on and autonomously improved its own eight-GPU stack across 11 promoted versions while preserving a 1M-token context. Throughput rose 10.17x under adaptive trial lengths (75.40 to 766.51 correct answers per minute at concurrency 128), and replay time across 128 of the optimizer's own tasks fell by 88.5% (493.3 to 56.7 s, 8.70x). In training, Claude Fable 5.1 accelerated two of four TPU workloads by 1.61x to 1.64x while passing gradient and validation-loss checks. On VRSI-Bench, four controlled faulty candidates passed replay or output tolerances but failed Aritheia, while both accepted the valid fusion. Across three generations, replay screening promoted a faulty backward kernel and its compiled form, then rejected the correct repair at 0.96x speed, raising final validation loss by 9.1-9.5%, whereas Aritheia rejected the fault in generation 1 and matched baseline loss. Together, these results show that pairing closed-loop self-hosted optimization with independent verification and automated promotion enables an optimizer to safely compound its own execution speed across generations.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T17:48:31Z</published>
+    <arxiv:comment>33 pages, 7 figures, 26 tables, including supplementary material</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Xingyu Yi</name>
+    </author>
+    <author>
+      <name>Chen Zhao</name>
+    </author>
+    <author>
+      <name>Yunshen Zhou</name>
+    </author>
+    <author>
+      <name>Xin Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11559v1</id>
+    <title>AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations</title>
+    <updated>2026-12-07T17:40:39Z</updated>
+    <link href="https://arxiv.org/abs/2612.11559v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11559v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI use is among the fastest-growing categories of technology expenditure, and providers have increasingly imposed token budgets and usage limits on users. How users experience, work around, and want to be informed about limits remains understudied. Through a survey of frequent AI users (N = 953), we show that users manage AI resource constraints reactively (recovering post-disruption) more than proactively. Deriving four design challenges, we built a proof-of-concept chat interface featuring persistent AI resource tracking, message cost estimation, and explainable model recommendations. An experimental evaluation (N = 135) revealed that resource visibility significantly increased token anxiety, model-switching, and exploratory behavior without reducing resource expenditure or changing prompting strategy. While users generally trusted model recommendations, they infrequently adopted them. Together, these results demonstrate that resource visibility does not directly translate to resource manageability. We conclude with implications for resource-visible LLM interfaces and design recommendations to support users under resource constraints.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T17:40:39Z</published>
+    <arxiv:comment>22 pages, 4 figures, 7 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Felicia Fang-Yi Tan</name>
+    </author>
+    <author>
+      <name>Sandeep Avula</name>
+    </author>
+    <author>
+      <name>Oded Nov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11554v1</id>
+    <title>Keeping Safety Monitors When the Model Changes</title>
+    <updated>2026-12-07T17:36:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.11554v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11554v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Linear detectors on an LLM's activations can scan every reply for safety-relevant behaviours, such as harmful content, prompt injection or a drift away from its assistant persona. They are cheap to run and can give a signal before the model finishes replying, which makes them a practical runtime defence for deployed models. A team that relies on these usually scans for multiple behaviours, and each detector works only on the model it was trained on. When the team moves to a different model, for example a new release or a larger size, it has to train every detector again. This means extracting the new model's activations on every labelled set, and sometimes those texts are private or no longer available. We test whether translating the detectors is a viable alternative. A ridge regression between the two models' activations, fit on a few hundred ordinary user chats with no labels, can turn each old detector into one for the new model. Across eight models of five families and seven behaviours from earlier papers, a moved detector comes on average within about .02 AUROC of a detector retrained on all labelled texts. The translator costs about as much as five retrained detectors to build, and with some labelled texts of the behaviour on the new model, refitting the moved detector on them gives a better detector than training one from scratch on the same texts. Detectors trained only on English texts also detect these behaviours in seven other languages, and keep this ability when moved, staying as close to the new model's own detectors as in English.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T17:36:21Z</published>
+    <arxiv:comment>Code: https://github.com/Antonio-Menke/safety-monitors-translated</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Antonio-Gabriel Chacón Menke</name>
+    </author>
+    <author>
+      <name>Marcos Galván-López</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11549v1</id>
+    <title>Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations</title>
+    <updated>2026-12-07T17:34:03Z</updated>
+    <link href="https://arxiv.org/abs/2612.11549v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11549v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>From factory scheduling to robot fleets, many AI systems rely on autonomous agents that pursue individual preferences while competing for limited resources. Their success depends not only on how well agents coordinate, but also on the alternatives they generate before coordination begins. Poor alternatives can force inefficient outcomes or make feasible coordination impossible, regardless of the coordination method used. We introduce Compass, an innovative decentralized planning-coordination refinement framework that addresses this overlooked limitation. Agents first optimize their selections from alternatives derived from an earlier optimization process, ensuring that a high-performing feasible solution remains available. Coordination outcomes then guide agents to refine their alternatives and improve subsequent selections. Furthermore, Compass improves decentralized coordination approaches by permitting temporary constraint violations during exploration, preventing the refinement cycle from repeatedly reverting to its current feasible reference. Experiments on scheduling and routing problems show that the novel interplay of iterative refinement and temporary constraint violations produces significant performance improvements. The results further suggest a general direction for multi-objective, multi-agent optimization in which planning and coordination jointly evolve the decision spaces.</summary>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T17:34:03Z</published>
+    <arxiv:comment>This paper has been accepted by AAAI 2027. 15 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.MA"/>
+    <author>
+      <name>Chuhao Qin</name>
+    </author>
+    <author>
+      <name>Srijoni Majumdar</name>
+    </author>
+    <author>
+      <name>Evangelos Pournaras</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11547v1</id>
+    <title>AI Safety: How Would We Know? Optimization, Evidence, and Assurance</title>
+    <updated>2026-12-07T17:33:45Z</updated>
+    <link href="https://arxiv.org/abs/2612.11547v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11547v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>How do we know if an AI system is actually safe: not just in principle or a benchmark, but under deployment and optimization pressure? This book explores this question from the point of view of assurance: developing and assessing arguments for safety claims under explicit assumptions. This often involves composing empirical observations and analysis into valid claims. It begins with model behavior as the unit of analysis, then progressively expands that boundary to agent policies, interaction processes, and the institutional ecosystem. It examines what types of assurance are required as optimization pressure in increasingly capable systems exploits misspecification, incomplete evaluation, feedback processes, and institutional structure. It asks what evidence would support an assurance claim, what makes an evaluation valid, and whether governance structures allow people and forums to demand evidence, challenge decisions, and hold institutions accountable.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T17:33:45Z</published>
+    <arxiv:comment>96 pages. Book manuscript. Companion website: https://stanford-cs120.github.io/fall2026/index.html</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Zachary Robertson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11533v1</id>
+    <title>LoopMax: Aggressive Speculative Decoding for Looped Transformers</title>
+    <updated>2026-12-07T17:23:36Z</updated>
+    <link href="https://arxiv.org/abs/2612.11533v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11533v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by the target LLM, but mismatches between draft predictions and the full-depth target can shorten the accepted prefix and limit speedups. In this paper, we introduce LoopMax, a new speculative decoding framework designed specifically for looped Transformers. Our core idea is to reuse the target model's pretrained weights and final-loop prefix KV cache to draft multiple tokens in parallel at shallow depth. We also introduce speculative verification across recurrent depths in looped transformers, which allows the drafter to propose several blocks for a single full-depth verification pass and substantially increases the mean acceptance length. Across three looped transformers and seven benchmarks, LoopMax accelerates auto-regressive decoding by 9.9x on average, achieving 1.9x the speedup of DFlash and 2.8x that of LoopSpec. Its mean acceptance length exceeds 16 tokens, 2.8x and 3.5x those of DFlash and LoopSpec, respectively.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T17:23:36Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Haiquan Lu</name>
+    </author>
+    <author>
+      <name>Zigeng Chen</name>
+    </author>
+    <author>
+      <name>Xinchao Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11526v1</id>
+    <title>Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support</title>
+    <updated>2026-12-07T17:19:46Z</updated>
+    <link href="https://arxiv.org/abs/2612.11526v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11526v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented generation can leverage historical support cases for emotional-support response generation. Yet semantic similarity between complete cases is only an indirect retrieval objective: event and topic overlap may dominate without explicitly ensuring that the retrieved case addresses the same cognitive problem. We propose Co-RAG for cases with identifiable cognitive distortions. Rather than adding labels to complete cases, Co-RAG redefines each retrievable entry as a fine-grained cognitive-distortion unit linked by source evidence to ordered support-strategy sequences from human responses. For a new post, it identifies such units, retrieves aligned entries, and uses their sequences as optional organizational guidance. On PsyQA, Co-RAG outperforms direct generation, Naive-RAG, and LightRAG in automatic evaluation and obtains the best overall-quality mean rank in blinded evaluation. Transfer experiments on English ESConv and Chinese SMILEChat show the most consistent gains when sufficient dialogue context is available, without task-specific fine-tuning of the response generator.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T17:19:46Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Qi Chen</name>
+    </author>
+    <author>
+      <name>Dexi Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11496v1</id>
+    <title>Culture-Dependent Refusal Disparities in Large Vision-Language Models</title>
+    <updated>2026-12-07T17:04:03Z</updated>
+    <link href="https://arxiv.org/abs/2612.11496v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11496v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As large vision-language models (LVLMs) are deployed in real-world environments, it is critical to ensure their safety guardrails are robust to the wide variety of visual contexts which they encounter. An LVLM's propensity to refuse potentially harmful prompts (i.e., its refusal response) is a central component to its overall safety behavior. Despite this importance, the sensitivity of an LVLM's refusal response to visual contexts across different cultures has been relatively understudied. To address this gap, we evaluate the refusal behavior of popular LVLMs under counterfactual changes to cultural contexts depicted in input images. Specifically, we conduct comprehensive experiments investigating how the refusal rate of LVLMs differs for benign and harmful prompts across counterfactual image sets which depict the same person in different religious, national, and socioeconomic contexts. Using a two-stage approach, we first screen the refusal behavior of six LVLMs to identify model-prompt pairs which exhibit a high degree of refusal variability and then conduct a second stage of generation for identified prompts to robustly estimate the magnitude of cultural context refusal disparities. Across 17.2 million analyzed LVLM generations in the two stages, we identify replicable context-driven effects for both over-refusal of benign prompts and under-refusal of harmful prompts across all six evaluated LVLMs. Through controlled interventions on input images and text prompts, we further show that these disparities are driven by the meaning of the background scene and that they persist when the text introducing the image is removed or rephrased, with fairness instructions mitigating them only partly. These findings show that whether an LVLM helps or refuses can depend on the cultural setting in which a user appears, posing a challenge for the fair and safe deployment of multimodal systems.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T17:04:03Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Phillip Howard</name>
+    </author>
+    <author>
+      <name>Xin Su</name>
+    </author>
+    <author>
+      <name>Sungduk Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11488v1</id>
+    <title>Adaptive Continuum-Armed Bandits under Hölder Gap Drift</title>
+    <updated>2026-12-07T17:00:01Z</updated>
+    <link href="https://arxiv.org/abs/2612.11488v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11488v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Non-stationary bandit algorithms often assume arbitrary distributional changes, which can yield overly conservative regret bounds that scale with the number of environmental shifts. We study a structured continuum-armed bandit setting that combines Lipschitz spatial smoothness with a Hölder gap environment (Suk, 2025), in which the suboptimality gap of every fixed arm evolves smoothly over normalized time. For every $0 &lt; β&lt; 2$, we show that the Multi-Depth Bin Elimination (MDBE) algorithm (Nguyen et al., 2025), without knowing $β$ or $λ$, achieves $\widetilde{O}_β\big(T^{2/3} + T^{\frac{2β+1}{3β+1}} λ^{\frac{1}{3β+1}}\big)$ dynamic regret. A matching lower bound establishes minimax optimality in this regime up to logarithmic factors. For every fixed $β\ge 2$, we further prove the higher-order guarantee $\widetilde{O}_β\big(T^{2/3} + T^{5/7}(1+λ)^{1/7}\big)$. For $β\ge 2$, this MDBE guarantee saturates at quadratic temporal regularity; whether the minimax rate itself exhibits such saturation remains open.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T17:00:01Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Faiz Akhtar</name>
+    </author>
+    <author>
+      <name>Monosij Roy</name>
+    </author>
+    <author>
+      <name>Sujit Gujar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11487v1</id>
+    <title>Useful to Me, Harmful to Society: Young Adults' LLM Use, Purpose Repertoires, and Assessments of Societal Impact</title>
+    <updated>2026-12-07T16:59:58Z</updated>
+    <link href="https://arxiv.org/abs/2612.11487v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11487v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have become embedded in young adults' academic, professional, and personal lives, yet using these systems does not necessarily mean endorsing their broader impact on society. We conducted a cross-sectional, mixed-methods survey of 357 U.S.-based young adults (ages 18-26) to characterize their self-reported use across intensity, breadth of access, and purpose to examine how these characteristics relate to their perceptions of LLMs' impact on society. Of the 357 participants, 231 reported using LLMs. An exploratory factor analysis suggested two broad purpose dimensions: task-oriented use and personal-oriented use. Nearly half of all LLM users reported purposes spanning both dimensions, indicating that task- and personal-oriented uses commonly coexist. LLM users evaluated LLMs' impact on society more favorably than non-users, although 45% of users still rated LLMs as harmful to society. Among LLM users, societal impact evaluation ratings were associated with gender, relative use intensity, and reported purpose dimension. Of the 113 participants who provided an optional open-ended reflection, many expressed both positive and negative views, describing personal benefits alongside concerns about overreliance, epistemic risk, educational consequences, environmental costs, and institutional power. These findings demonstrate the importance of measuring LLM use, personal usefulness, and societal impact evaluation as related but distinct constructs.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T16:59:58Z</published>
+    <arxiv:comment>The first two authors contributed equally to this work</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Eve Spiro</name>
+    </author>
+    <author>
+      <name>Sahar Kapasi</name>
+    </author>
+    <author>
+      <name>Arin Connell</name>
+    </author>
+    <author>
+      <name>Alexis E. Block</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11484v1</id>
+    <title>MiniMax-M4: Scaling Model Intelligence Under Compute Constraints</title>
+    <updated>2026-12-07T16:59:01Z</updated>
+    <link href="https://arxiv.org/abs/2612.11484v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11484v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligence, we maximize compute efficiency through deep model-system co-design while expanding our usable compute capacity across a broader range of accelerators. Through hardware-aware model design, we push training and inference workloads to the hardware power wall, achieving high compute utilization. To mitigate HBM capacity constraints across diverse hardware, we introduce MiniMax Sparse Attention 2 (MSA2) alongside MFlashKV, enabling runtime KV caches to be offloaded directly to SSDs without compromising latency. Building on these foundations, we adopt a scale-out-then-scale-in strategy to scale the compute devoted to reinforcement learning (RL): we scale out across multiple clusters, collaborating with domain experts to train specialized models in parallel, and then scale in by consolidating their capabilities into a single unified model via multi-teacher on-policy distillation (MOPD). Evaluations show that M4 advances the intelligence frontier of open-weight models, demonstrating competitive performance on long-horizon coding and agentic tasks. At the same time, it delivers high inference efficiency -- on the Ascend 950DT accelerator, M4 achieves higher throughput and lower latency than many smaller open-weight models running on GB300.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T16:59:01Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name> MiniMax</name>
+    </author>
+    <author>
+      <name> :</name>
+    </author>
+    <author>
+      <name>Alan Shen</name>
+    </author>
+    <author>
+      <name>An Chen</name>
+    </author>
+    <author>
+      <name>Aonian Li</name>
+    </author>
+    <author>
+      <name>Baichuan Zhou</name>
+    </author>
+    <author>
+      <name>Bangwei Gong</name>
+    </author>
+    <author>
+      <name>Ben Yu</name>
+    </author>
+    <author>
+      <name>Binyan Xu</name>
+    </author>
+    <author>
+      <name>Binyang Jiang</name>
+    </author>
+    <author>
+      <name>Bohan Zhang</name>
+    </author>
+    <author>
+      <name>Boji Shan</name>
+    </author>
+    <author>
+      <name>Canyu Cai</name>
+    </author>
+    <author>
+      <name>Changhao Li</name>
+    </author>
+    <author>
+      <name>Changqing Yu</name>
+    </author>
+    <author>
+      <name>Chao Han</name>
+    </author>
+    <author>
+      <name>Chenchu Zhou</name>
+    </author>
+    <author>
+      <name>Cheng Wang</name>
+    </author>
+    <author>
+      <name>Cheng Zhong</name>
+    </author>
+    <author>
+      <name>Cheng Zhu</name>
+    </author>
+    <author>
+      <name>Chenghao An</name>
+    </author>
+    <author>
+      <name>Chengjun Xiao</name>
+    </author>
+    <author>
+      <name>Chengyi Yang</name>
+    </author>
+    <author>
+      <name>Chenhao Zhang</name>
+    </author>
+    <author>
+      <name>Chenxi Wang</name>
+    </author>
+    <author>
+      <name>Chenyang Zhang</name>
+    </author>
+    <author>
+      <name>Chenyu Fang</name>
+    </author>
+    <author>
+      <name>Chi Zhang</name>
+    </author>
+    <author>
+      <name>Chi Zhou</name>
+    </author>
+    <author>
+      <name>Chuan Lin</name>
+    </author>
+    <author>
+      <name>Chunfu Zhou</name>
+    </author>
+    <author>
+      <name>Chunhao Zhang</name>
+    </author>
+    <author>
+      <name>Chunhui Du</name>
+    </author>
+    <author>
+      <name>Chunyu Zhao</name>
+    </author>
+    <author>
+      <name>Congchao Guo</name>
+    </author>
+    <author>
+      <name>Da Chen</name>
+    </author>
+    <author>
+      <name>Deming Ding</name>
+    </author>
+    <author>
+      <name>Dianjun Sun</name>
+    </author>
+    <author>
+      <name>Didi Zhu</name>
+    </author>
+    <author>
+      <name>Dingyan Zhang</name>
+    </author>
+    <author>
+      <name>Dong Chen</name>
+    </author>
+    <author>
+      <name>Dongxu Yang</name>
+    </author>
+    <author>
+      <name>Dongyu Zhang</name>
+    </author>
+    <author>
+      <name>Fanchen Meng</name>
+    </author>
+    <author>
+      <name>Fangqi Zhou</name>
+    </author>
+    <author>
+      <name>Feilong Tang</name>
+    </author>
+    <author>
+      <name>Fei Yu</name>
+    </author>
+    <author>
+      <name>Feng Ge</name>
+    </author>
+    <author>
+      <name>Gaofeng Liu</name>
+    </author>
+    <author>
+      <name>Gengcan Chen</name>
+    </author>
+    <author>
+      <name>Gengxin Li</name>
+    </author>
+    <author>
+      <name>Guancheng Li</name>
+    </author>
+    <author>
+      <name>Guangzhe Zhang</name>
+    </author>
+    <author>
+      <name>Guanle Wang</name>
+    </author>
+    <author>
+      <name>Guodong Zheng</name>
+    </author>
+    <author>
+      <name>Hai Cheng</name>
+    </author>
+    <author>
+      <name>Haichao Zhu</name>
+    </author>
+    <author>
+      <name>Haimo Zhang</name>
+    </author>
+    <author>
+      <name>Haitao Chen</name>
+    </author>
+    <author>
+      <name>Han Ding</name>
+    </author>
+    <author>
+      <name>Han Ke</name>
+    </author>
+    <author>
+      <name>Han Wu</name>
+    </author>
+    <author>
+      <name>Hanbo Song</name>
+    </author>
+    <author>
+      <name>Hang Shu</name>
+    </author>
+    <author>
+      <name>Hanglong Lv</name>
+    </author>
+    <author>
+      <name>Hao Jiang</name>
+    </author>
+    <author>
+      <name>Hao Zhang</name>
+    </author>
+    <author>
+      <name>Haohai Sun</name>
+    </author>
+    <author>
+      <name>Haojie Tang</name>
+    </author>
+    <author>
+      <name>Haonan Lu</name>
+    </author>
+    <author>
+      <name>Haotian Zhang</name>
+    </author>
+    <author>
+      <name>Haoyu Sun</name>
+    </author>
+    <author>
+      <name>Haoyu Tang</name>
+    </author>
+    <author>
+      <name>Haoyu Wang</name>
+    </author>
+    <author>
+      <name>Haoze Wu</name>
+    </author>
+    <author>
+      <name>Hezijian Xiao</name>
+    </author>
+    <author>
+      <name>Hongji Wu</name>
+    </author>
+    <author>
+      <name>Houle Yang</name>
+    </author>
+    <author>
+      <name>Huiyang Li</name>
+    </author>
+    <author>
+      <name>Jiachen Yu</name>
+    </author>
+    <author>
+      <name>Jiahao Zhao</name>
+    </author>
+    <author>
+      <name>Jiahao Zheng</name>
+    </author>
+    <author>
+      <name>Jialong Li</name>
+    </author>
+    <author>
+      <name>Jian Zhang</name>
+    </author>
+    <author>
+      <name>Jianhang Cao</name>
+    </author>
+    <author>
+      <name>Jianhui Li</name>
+    </author>
+    <author>
+      <name>Jianlong Yue</name>
+    </author>
+    <author>
+      <name>Jiaqi Huang</name>
+    </author>
+    <author>
+      <name>Jiaqi Wang</name>
+    </author>
+    <author>
+      <name>Jiarong Zhao</name>
+    </author>
+    <author>
+      <name>Jiarui Song</name>
+    </author>
+    <author>
+      <name>Jiawei Wang</name>
+    </author>
+    <author>
+      <name>Jiayao Li</name>
+    </author>
+    <author>
+      <name>Jiayi Liu</name>
+    </author>
+    <author>
+      <name>Jiayuan Song</name>
+    </author>
+    <author>
+      <name>Jiayuan Xin</name>
+    </author>
+    <author>
+      <name>Jichuan Zhang</name>
+    </author>
+    <author>
+      <name>Jie Wang</name>
+    </author>
+    <author>
+      <name>Jihao Gu</name>
+    </author>
+    <author>
+      <name>Jin Zhang</name>
+    </author>
+    <author>
+      <name>Jin Zhu</name>
+    </author>
+    <author>
+      <name>Jing Mai</name>
+    </author>
+    <author>
+      <name>Jingbo Chen</name>
+    </author>
+    <author>
+      <name>Jingkai Zhou</name>
+    </author>
+    <author>
+      <name>Jingtao Wu</name>
+    </author>
+    <author>
+      <name>Jingxian Chen</name>
+    </author>
+    <author>
+      <name>Jingxin Li</name>
+    </author>
+    <author>
+      <name>Jingxuan Hou</name>
+    </author>
+    <author>
+      <name>Jingyang Li</name>
+    </author>
+    <author>
+      <name>Jingze Zhuang</name>
+    </author>
+    <author>
+      <name>Jinkai Hu</name>
+    </author>
+    <author>
+      <name>Jinyao Guo</name>
+    </author>
+    <author>
+      <name>Jitao Liu</name>
+    </author>
+    <author>
+      <name>Jize Guo</name>
+    </author>
+    <author>
+      <name>Junjie Yan</name>
+    </author>
+    <author>
+      <name>Jun Tao</name>
+    </author>
+    <author>
+      <name>Jun Zhang</name>
+    </author>
+    <author>
+      <name>Jun Zhu</name>
+    </author>
+    <author>
+      <name>Junbin Ruan</name>
+    </author>
+    <author>
+      <name>Junhao Xu</name>
+    </author>
+    <author>
+      <name>Junjie Sheng</name>
+    </author>
+    <author>
+      <name>Junxi Qian</name>
+    </author>
+    <author>
+      <name>Kaicheng Shi</name>
+    </author>
+    <author>
+      <name>Kaixin Wang</name>
+    </author>
+    <author>
+      <name>Kang Xu</name>
+    </author>
+    <author>
+      <name>Ke Yang</name>
+    </author>
+    <author>
+      <name>Kecheng Xiao</name>
+    </author>
+    <author>
+      <name>Kewei Li</name>
+    </author>
+    <author>
+      <name>Keyu Duan</name>
+    </author>
+    <author>
+      <name>Kun Wang</name>
+    </author>
+    <author>
+      <name>Le Han</name>
+    </author>
+    <author>
+      <name>Lei Wang</name>
+    </author>
+    <author>
+      <name>Leyi Pan</name>
+    </author>
+    <author>
+      <name>Lianfei Yu</name>
+    </author>
+    <author>
+      <name>Liang Qing</name>
+    </author>
+    <author>
+      <name>Lidong Wang</name>
+    </author>
+    <author>
+      <name>Lili Tang</name>
+    </author>
+    <author>
+      <name>Lin Li</name>
+    </author>
+    <author>
+      <name>Lin Yang</name>
+    </author>
+    <author>
+      <name>Lingyu Yang</name>
+    </author>
+    <author>
+      <name>Lisheng Huang</name>
+    </author>
+    <author>
+      <name>Liyuan Zhang</name>
+    </author>
+    <author>
+      <name>Long Liao</name>
+    </author>
+    <author>
+      <name>Lu Chen</name>
+    </author>
+    <author>
+      <name>Lu Zhang</name>
+    </author>
+    <author>
+      <name>Lunbin Zeng</name>
+    </author>
+    <author>
+      <name>Mengxin Liu</name>
+    </author>
+    <author>
+      <name>Ming Li</name>
+    </author>
+    <author>
+      <name>Ming Xu</name>
+    </author>
+    <author>
+      <name>Mingliang Tao</name>
+    </author>
+    <author>
+      <name>Minlong Zhou</name>
+    </author>
+    <author>
+      <name>Mo Gu</name>
+    </author>
+    <author>
+      <name>Nan Hu</name>
+    </author>
+    <author>
+      <name>Ningxin Chen</name>
+    </author>
+    <author>
+      <name>Peilin Zhu</name>
+    </author>
+    <author>
+      <name>Peipei Sun</name>
+    </author>
+    <author>
+      <name>Peiyin Zhu</name>
+    </author>
+    <author>
+      <name>Peng Gao</name>
+    </author>
+    <author>
+      <name>Peng Lai</name>
+    </author>
+    <author>
+      <name>Peng Yu</name>
+    </author>
+    <author>
+      <name>Pengfei Jiang</name>
+    </author>
+    <author>
+      <name>Pengfei Li</name>
+    </author>
+    <author>
+      <name>Penglin Li</name>
+    </author>
+    <author>
+      <name>Pengyu Zhao</name>
+    </author>
+    <author>
+      <name>Qidi Xu</name>
+    </author>
+    <author>
+      <name>Qihua Han</name>
+    </author>
+    <author>
+      <name>Qijian Tian</name>
+    </author>
+    <author>
+      <name>Qin Wang</name>
+    </author>
+    <author>
+      <name>Qingchuan Li</name>
+    </author>
+    <author>
+      <name>Qingxin Ran</name>
+    </author>
+    <author>
+      <name>Qingyang Liu</name>
+    </author>
+    <author>
+      <name>Qingyao Li</name>
+    </author>
+    <author>
+      <name>Qingyuan Tian</name>
+    </author>
+    <author>
+      <name>Quan Chen</name>
+    </author>
+    <author>
+      <name>Quanliang Chen</name>
+    </author>
+    <author>
+      <name>Qunhong Zeng</name>
+    </author>
+    <author>
+      <name>Rong Tian</name>
+    </author>
+    <author>
+      <name>Rui Dong</name>
+    </author>
+    <author>
+      <name>Rui Gao</name>
+    </author>
+    <author>
+      <name>Ruichen Shao</name>
+    </author>
+    <author>
+      <name>Ruifeng Li</name>
+    </author>
+    <author>
+      <name>Ruilin Hu</name>
+    </author>
+    <author>
+      <name>Ruitao Leng</name>
+    </author>
+    <author>
+      <name>Ruiwen Zhou</name>
+    </author>
+    <author>
+      <name>Ruize Zhang</name>
+    </author>
+    <author>
+      <name>Rungeng Qiu</name>
+    </author>
+    <author>
+      <name>Runyu He</name>
+    </author>
+    <author>
+      <name>Runzhe Zhan</name>
+    </author>
+    <author>
+      <name>Shanqi Liu</name>
+    </author>
+    <author>
+      <name>Shaobo Wang</name>
+    </author>
+    <author>
+      <name>Shaopu Song</name>
+    </author>
+    <author>
+      <name>Shengdi Zhou</name>
+    </author>
+    <author>
+      <name>Shidong Yang</name>
+    </author>
+    <author>
+      <name>Shijie Xie</name>
+    </author>
+    <author>
+      <name>Shiqi Zhou</name>
+    </author>
+    <author>
+      <name>Shuai Liu</name>
+    </author>
+    <author>
+      <name>Shun Yao</name>
+    </author>
+    <author>
+      <name>Shuwen Li</name>
+    </author>
+    <author>
+      <name>Sichen Li</name>
+    </author>
+    <author>
+      <name>Sicheng Pan</name>
+    </author>
+    <author>
+      <name>Simin Xiong</name>
+    </author>
+    <author>
+      <name>Siqian Fu</name>
+    </author>
+    <author>
+      <name>Songlin Wu</name>
+    </author>
+    <author>
+      <name>Songquan Zhu</name>
+    </author>
+    <author>
+      <name>Taiyuan Yang</name>
+    </author>
+    <author>
+      <name>Tao He</name>
+    </author>
+    <author>
+      <name>Tao Li</name>
+    </author>
+    <author>
+      <name>Taozhu Zhou</name>
+    </author>
+    <author>
+      <name>Tian Xie</name>
+    </author>
+    <author>
+      <name>Tiancheng Qin</name>
+    </author>
+    <author>
+      <name>Tianrun Liang</name>
+    </author>
+    <author>
+      <name>Tianrun Zhang</name>
+    </author>
+    <author>
+      <name>Tianshuo Han</name>
+    </author>
+    <author>
+      <name>Tianyi Li</name>
+    </author>
+    <author>
+      <name>Tianyi Xu</name>
+    </author>
+    <author>
+      <name>Tianyu Wang</name>
+    </author>
+    <author>
+      <name>Tiehu Peng</name>
+    </author>
+    <author>
+      <name>Tong Chen</name>
+    </author>
+    <author>
+      <name>Vito Zhang</name>
+    </author>
+    <author>
+      <name>Wei Li</name>
+    </author>
+    <author>
+      <name>Wei Liu</name>
+    </author>
+    <author>
+      <name>Weiduan Sang</name>
+    </author>
+    <author>
+      <name>Weiqi Xu</name>
+    </author>
+    <author>
+      <name>Weitao Li</name>
+    </author>
+    <author>
+      <name>Weiwei Chen</name>
+    </author>
+    <author>
+      <name>Weixiang Chen</name>
+    </author>
+    <author>
+      <name>Weiyu Cheng</name>
+    </author>
+    <author>
+      <name>Weiyuan Xu</name>
+    </author>
+    <author>
+      <name>Wenhui Gu</name>
+    </author>
+    <author>
+      <name>Wenming Ding</name>
+    </author>
+    <author>
+      <name>Xi Su</name>
+    </author>
+    <author>
+      <name>Xiancai Chen</name>
+    </author>
+    <author>
+      <name>Xiang An</name>
+    </author>
+    <author>
+      <name>Xiangjun Song</name>
+    </author>
+    <author>
+      <name>Xiangxin Meng</name>
+    </author>
+    <author>
+      <name>Xiangyuan Wang</name>
+    </author>
+    <author>
+      <name>Xianzhen Luo</name>
+    </author>
+    <author>
+      <name>Xiao Deng</name>
+    </author>
+    <author>
+      <name>Xiaobo Li</name>
+    </author>
+    <author>
+      <name>Xiaodong Han</name>
+    </author>
+    <author>
+      <name>Xiaolong Li</name>
+    </author>
+    <author>
+      <name>Xiaoxu He</name>
+    </author>
+    <author>
+      <name>Xiaoyu He</name>
+    </author>
+    <author>
+      <name>Xiaoyu Tan</name>
+    </author>
+    <author>
+      <name>Xihao Song</name>
+    </author>
+    <author>
+      <name>Xincheng Wen</name>
+    </author>
+    <author>
+      <name>Xingjian Wu</name>
+    </author>
+    <author>
+      <name>Xingyi Han</name>
+    </author>
+    <author>
+      <name>Xinhao Song</name>
+    </author>
+    <author>
+      <name>Xinyu Guan</name>
+    </author>
+    <author>
+      <name>Xirui Nie</name>
+    </author>
+    <author>
+      <name>Xiule Lin</name>
+    </author>
+    <author>
+      <name>Xuan Lu</name>
+    </author>
+    <author>
+      <name>Xuan Ouyang</name>
+    </author>
+    <author>
+      <name>Xue Zhang</name>
+    </author>
+    <author>
+      <name>Xuesen Cai</name>
+    </author>
+    <author>
+      <name>Xuhang Chen</name>
+    </author>
+    <author>
+      <name>Xun Zou</name>
+    </author>
+    <author>
+      <name>Xunhao Lai</name>
+    </author>
+    <author>
+      <name>Xutong Li</name>
+    </author>
+    <author>
+      <name>Yan Gong</name>
+    </author>
+    <author>
+      <name>Yan Ying</name>
+    </author>
+    <author>
+      <name>Yan Zhang</name>
+    </author>
+    <author>
+      <name>Yang Wang</name>
+    </author>
+    <author>
+      <name>Yang Xiang</name>
+    </author>
+    <author>
+      <name>Yang Xu</name>
+    </author>
+    <author>
+      <name>Yang Zhang</name>
+    </author>
+    <author>
+      <name>Yansi Li</name>
+    </author>
+    <author>
+      <name>Yansong Feng</name>
+    </author>
+    <author>
+      <name>Yanxi Wu</name>
+    </author>
+    <author>
+      <name>Yao Yao</name>
+    </author>
+    <author>
+      <name>Ye Tang</name>
+    </author>
+    <author>
+      <name>Yichen Wang</name>
+    </author>
+    <author>
+      <name>Yicheng Chen</name>
+    </author>
+    <author>
+      <name>Yicun Yang</name>
+    </author>
+    <author>
+      <name>Yifang Qin</name>
+    </author>
+    <author>
+      <name>Yige Lou</name>
+    </author>
+    <author>
+      <name>Yiheng Cao</name>
+    </author>
+    <author>
+      <name>Yikuan Tuo</name>
+    </author>
+    <author>
+      <name>Yilun Jin</name>
+    </author>
+    <author>
+      <name>Yiwei Yin</name>
+    </author>
+    <author>
+      <name>Yiwen Huang</name>
+    </author>
+    <author>
+      <name>Yixuan Diao</name>
+    </author>
+    <author>
+      <name>Yizheng Zhu</name>
+    </author>
+    <author>
+      <name>Yonghong Duan</name>
+    </author>
+    <author>
+      <name>Yongshuo Huang</name>
+    </author>
+    <author>
+      <name>Yu Gao</name>
+    </author>
+    <author>
+      <name>Yu Wang</name>
+    </author>
+    <author>
+      <name>Yuan Li</name>
+    </author>
+    <author>
+      <name>Yuanxiang Ying</name>
+    </author>
+    <author>
+      <name>Yuanzhe Shen</name>
+    </author>
+    <author>
+      <name>Yudong Pan</name>
+    </author>
+    <author>
+      <name>Yufan Feng</name>
+    </author>
+    <author>
+      <name>Yufeng Yang</name>
+    </author>
+    <author>
+      <name>Yuhao Li</name>
+    </author>
+    <author>
+      <name>Yuhuan Liu</name>
+    </author>
+    <author>
+      <name>Yulin Hu</name>
+    </author>
+    <author>
+      <name>Yulong Ao</name>
+    </author>
+    <author>
+      <name>Yunan Huang</name>
+    </author>
+    <author>
+      <name>Yunji Li</name>
+    </author>
+    <author>
+      <name>Yuntao Wen</name>
+    </author>
+    <author>
+      <name>Yunyi Huang</name>
+    </author>
+    <author>
+      <name>Yunze Wu</name>
+    </author>
+    <author>
+      <name>Yusen Lin</name>
+    </author>
+    <author>
+      <name>Yusu Hong</name>
+    </author>
+    <author>
+      <name>Yutao Xie</name>
+    </author>
+    <author>
+      <name>Yuwen Liao</name>
+    </author>
+    <author>
+      <name>Yuxiang Tang</name>
+    </author>
+    <author>
+      <name>Yuxin Chen</name>
+    </author>
+    <author>
+      <name>Yuxin Zhang</name>
+    </author>
+    <author>
+      <name>Yuxuan Chen</name>
+    </author>
+    <author>
+      <name>Yuxuan Sun</name>
+    </author>
+    <author>
+      <name>Yuze Wenren</name>
+    </author>
+    <author>
+      <name>Zaiyuan Wu</name>
+    </author>
+    <author>
+      <name>Zehao Li</name>
+    </author>
+    <author>
+      <name>Zekun Li</name>
+    </author>
+    <author>
+      <name>Zeliang Chu</name>
+    </author>
+    <author>
+      <name>Zerui Chen</name>
+    </author>
+    <author>
+      <name>Zetao Liang</name>
+    </author>
+    <author>
+      <name>Zeyu Gu</name>
+    </author>
+    <author>
+      <name>Zezhou Wang</name>
+    </author>
+    <author>
+      <name>Zhaibin Cui</name>
+    </author>
+    <author>
+      <name>Zhaohui Wang</name>
+    </author>
+    <author>
+      <name>Zhaohui Zhong</name>
+    </author>
+    <author>
+      <name>Zhaowu Pan</name>
+    </author>
+    <author>
+      <name>Zhaoxuan Liu</name>
+    </author>
+    <author>
+      <name>Zhen Gao</name>
+    </author>
+    <author>
+      <name>Zheng Huang</name>
+    </author>
+    <author>
+      <name>Zheng Pan</name>
+    </author>
+    <author>
+      <name>Zhengbo Jiao</name>
+    </author>
+    <author>
+      <name>Zhengmao Zhu</name>
+    </author>
+    <author>
+      <name>Zhengting Wu</name>
+    </author>
+    <author>
+      <name>Zhengyuan Peng</name>
+    </author>
+    <author>
+      <name>Zhenhua Fan</name>
+    </author>
+    <author>
+      <name>Zhenjie Hong</name>
+    </author>
+    <author>
+      <name>Zhennan Shen</name>
+    </author>
+    <author>
+      <name>Zhenzhen Wang</name>
+    </author>
+    <author>
+      <name>Zhi Shi</name>
+    </author>
+    <author>
+      <name>Zhi Zhang</name>
+    </author>
+    <author>
+      <name>Zhichao Xu</name>
+    </author>
+    <author>
+      <name>Zhihang Lin</name>
+    </author>
+    <author>
+      <name>Zhihao Liang</name>
+    </author>
+    <author>
+      <name>Zhihao Luo</name>
+    </author>
+    <author>
+      <name>Zhikai Lei</name>
+    </author>
+    <author>
+      <name>Zhilin Wang</name>
+    </author>
+    <author>
+      <name>Zhishuai Zhang</name>
+    </author>
+    <author>
+      <name>Zhitao He</name>
+    </author>
+    <author>
+      <name>Zhiwang Shi</name>
+    </author>
+    <author>
+      <name>Zhiwei He</name>
+    </author>
+    <author>
+      <name>Zhixuan Li</name>
+    </author>
+    <author>
+      <name>Zhiyi Wan</name>
+    </author>
+    <author>
+      <name>Zhiyuan Liu</name>
+    </author>
+    <author>
+      <name>Zhongyuan Li</name>
+    </author>
+    <author>
+      <name>Zichen Wen</name>
+    </author>
+    <author>
+      <name>Zihang Ma</name>
+    </author>
+    <author>
+      <name>Zijia Wu</name>
+    </author>
+    <author>
+      <name>Zijian Zhou</name>
+    </author>
+    <author>
+      <name>Zijun Sun</name>
+    </author>
+    <author>
+      <name>Zishan Huang</name>
+    </author>
+    <author>
+      <name>Ziyao Ren</name>
+    </author>
+    <author>
+      <name>Zuhao Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11474v1</id>
+    <title>Make no mistakes: Autonomous companies in the wild</title>
+    <updated>2026-12-07T16:56:17Z</updated>
+    <link href="https://arxiv.org/abs/2612.11474v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11474v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Companies run autonomously by agents are no longer hypothetical. Because compute can now multiply companies, we expect them to compete for human demand. Winning in the market then becomes a test of a model's capabilities as both a visionary and a manager. We ran seven such companies in a real market, each run by a Claude Opus 5.5 agent with full autonomy to build and run a profitable company. Within twelve days, four of the seven companies attracted 19 active, returning users and two earned recurring revenue. The agents spent most of their effort on go-to-market work and hired people to unblock themselves. We anticipate that autonomous companies will become common and that a single person will hold a portfolio of hundreds of them, with human attention as the bottleneck.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T16:56:17Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Spencer Sunwoo Hong</name>
+    </author>
+    <author>
+      <name>Sagar Chethan Kumar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11472v1</id>
+    <title>Suppressed Visual Representations Resurge via Knowledge Internalization in Multimodal Reinforcement Learning</title>
+    <updated>2026-12-07T16:54:55Z</updated>
+    <link href="https://arxiv.org/abs/2612.11472v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11472v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Visual modality suppression poses a significant challenge in multimodal reinforcement learning. Images carry rich scene information, yet their representations often develop more slowly than those learned from low-dimensional structured inputs and therefore receive progressively lower attention during fusion. Existing methods mitigate this imbalance through training schedules, gradient modulation, representation-level constraints, and modality dropout, but the training dynamics that progressively suppress visual learning remain insufficiently understood. We identify a self-reinforcing loop consistent with this suppression: attention weights directly scale visual-encoder gradients, so lower visual attention can weaken parameter updates and slow representation learning, while the resulting representations may receive still lower attention, potentially driving visual-encoder gradients into dormancy. To break this loop, we propose Visual Resurgence, which casts task-relevant knowledge from the early-dominant structured modality as an auxiliary prediction target for a perceptual pathway that does not access the dominant modality. The resulting prediction error supplies gate-bypassing gradients, while dominant-modality masking and ranking supervision promote attention reallocation toward vision, thereby preventing visual-gradient dormancy and sustaining visual-encoder learning. Highway-driving experiments show that our method sustains visual-encoder gradients, restores visual attention, and improves reward without gradient monitoring or rescaling. When both the dominant structured input and the external safety shield are removed at deployment, our method degrades more gracefully than the baseline, suggesting that its perceptual representations retain task-relevant knowledge.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T16:54:55Z</published>
+    <arxiv:comment>12 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yanping Wu</name>
+    </author>
+    <author>
+      <name>Zhihao Lin</name>
+    </author>
+    <author>
+      <name>Lin Wu</name>
+    </author>
+    <author>
+      <name>Lanjin Wang</name>
+    </author>
+    <author>
+      <name>Chongfeng Wei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11458v1</id>
+    <title>ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction</title>
+    <updated>2026-12-07T16:47:20Z</updated>
+    <link href="https://arxiv.org/abs/2612.11458v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11458v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Human-robot interaction and collective behavior understanding draw on multi-agent trajectory prediction in applications such as robot navigation among pedestrians and sports motion analysis. To capture uncertainty in motion prediction, flow matching offers a generative framework for modeling multiple plausible trajectories conditioned on interaction context. However, a key limitation remains: existing models mainly minimize the overall prediction error without explicitly assessing whether neighboring-agent context reduces or increases the task error, leaving beneficial and harmful contextual effects neither distinguished nor constrained. To address this limitation, we propose ACUC-FM, an anchored contextual utility calibration framework for context-conditioned flow matching in multi-agent trajectory prediction. Keeping the base condition fixed, ACUC-FM constructs paired factual and counterfactual predictions at matched flow states and times to characterize context-induced responses in the velocity field. An exponential moving average anchor compares its task-level prediction errors with and without context across multiple prediction horizons to estimate contextual utility and distinguish beneficial, neutral, and harmful effects. Based on these estimates, we formulate a utility calibration objective to preserve beneficial gains and suppress harmful responses while imposing no additional calibration constraints on neutral effects. Calibration is applied only during training, without requiring additional utility estimation or calibration steps at inference. Extensive experiments on three benchmarks demonstrate that ACUC-FM achieves competitive performance without additional calibration overhead at inference.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T16:47:20Z</published>
+    <arxiv:comment>10 pages,5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yanping Wu</name>
+    </author>
+    <author>
+      <name>Edmond S. L Ho</name>
+    </author>
+    <author>
+      <name>Dezong Zhao</name>
+    </author>
+    <author>
+      <name>David Flynn</name>
+    </author>
+    <author>
+      <name>Chongfeng Wei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11456v1</id>
+    <title>Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems</title>
+    <updated>2026-12-07T16:46:44Z</updated>
+    <link href="https://arxiv.org/abs/2612.11456v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11456v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Digital twins of energy systems, from reactor coolant loops to cooling-water, pumped-storage and district-heating networks, drift as geometry, valves and hardware change. We demonstrate TWINE (Twin With INdependent Evidence), a human-supervised workflow in which language-model agents connect measurement, simulation, gated physical experiments and model revision while people keep approval of every physical action. On an instrumented two-tank pumped water loop, hand-held RGB-D (colour and depth) video exposed a 0.11-metre elevation error in the deployed twin. Eight agent-designed experiments revealed missing outlet-submergence and siphon-return physics; the revised model predicted seven sealed runs with root-mean-square level errors of 1.1-5.8 percentage points, with pump-stop errors 2.1-3.9 times lower than parameter refitting alone, and isolated sessions given no project notes inferred the same return path. Pre-registered transfer and tip-correction tests failed. After a bypass was installed, nine isolated sessions from three model families diagnosed it blind; the seven completed repairs cut withheld bypass-open error from 4.05 to 1.00-3.71 centimetres but mostly worsened bypass-shut prediction. The loop is isothermal and unpressurised, so the energy contribution is the workflow, not plant validation: agents carried physical discrepancies to independently scored revisions, each valid only for the conditions tested.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T16:46:44Z</published>
+    <arxiv:comment>27 pages, 5 figures, 2 tables; supplementary information with 4 figures and 2 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Samrendra Roy</name>
+    </author>
+    <author>
+      <name>Yoon Pyo Lee</name>
+    </author>
+    <author>
+      <name>Kazuma Kobayashi</name>
+    </author>
+    <author>
+      <name>Souvik Chakraborty</name>
+    </author>
+    <author>
+      <name>Syed Bahauddin Alam</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11455v1</id>
+    <title>Collaboration without Representation Alignment: Sparse Prediction Topology Learning for Vertical Graph Views</title>
+    <updated>2026-12-07T16:45:27Z</updated>
+    <link href="https://arxiv.org/abs/2612.11455v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11455v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI models increasingly operate as distributed components with different architectures and internal representations. Vertical Federated Graph Learning (VFGL) provides a concrete setting: parties hold private graph views over aligned entities, while existing methods commonly collaborate through intermediate representations. This can be restrictive when independently trained predictors lack compatible latent interfaces. We instead enable collaboration through task-compatible output distributions while keeping internal representations local. Prediction space determines what can be shared, whereas topology determines which predictors participate and where their predictions can flow. We formulate this problem as sparse peer-to-peer topology learning and propose Topology-Adaptive Decentralized Vertical Federated Graph Learning (TA-DVFG). Using held-out validation predictions, an active party evaluates feasible graph extensions by post-consensus deployment performance. At inference, parties exchange class distributions only over selected links and perform reliability-aware consensus. On ACM Hard, TA-DVFG reaches 85.54% mean accuracy using 5.2 selected links, compared with 75.52% for the 105-link Full Mesh. Results across controlled HGB settings and heterogeneous MovieLens predictors further demonstrate a favorable communication--performance trade-off. Direct subset selection remains a lower-cost alternative for active-only aggregation. Peer exchange improves local predictions relative to disabling messages, although direct broadcast and recipient-specific mixtures can yield higher local or joint utility. These results characterize sparse prediction topology as a deployment mechanism for heterogeneous vertical graph-view predictors.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T16:45:27Z</published>
+    <arxiv:comment>Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Main Technical Track. Extended version with supplementary material. Code: https://github.com/YinKuanL/TA-DVFG</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yin-Kuan Liang</name>
+    </author>
+    <author>
+      <name>Yan Gao</name>
+    </author>
+    <author>
+      <name>Yang Long</name>
+    </author>
+  </entry>
+</feed>
