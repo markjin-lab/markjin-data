@@ -1,0 +1,1170 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ex7j+G8rA8xEdLxZX1ezkqFoAiw</id>
+  <title>arXiv Query: search_query=cat:stat.ML&amp;id_list=&amp;start=0&amp;max_results=50</title>
+  <updated>2027-01-01T20:13:23Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:stat.ML&amp;start=0&amp;max_results=50&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>83088</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.51164v1</id>
+    <title>High-dimensional Bayesian Inversion with Black-box Simulators</title>
+    <updated>2026-12-31T18:53:58Z</updated>
+    <link href="https://arxiv.org/abs/2612.51164v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.51164v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-based Bayesian inference techniques such as advanced MCMC methods, like Hamiltonian Monte Carlo, or methods that parameterize the posterior (Variational Inference). We address this critical issue by introducing a modular approach that combines black-box variational inference (BBVI) with deep generative priors, enabling efficient and accurate high-dimensional Bayesian inversion with a black-box forward map. Our methodology introduces a novel gradient correction term and sampling strategy tailored for BBVI, which collectively diminish gradient errors by several orders of magnitude, even with minimal batch sizes. This results in significant reduction in the number of forward model evaluations required. Furthermore, integrating our method with Generative Adversarial Network (GAN)-based priors enables the solution of high-dimensional inverse problems. We validate our algorithm's effectiveness on multiple physics-based inverse problems using both simulated and experimental data, including a problem of hydraulic tomography. In comparison to Markov Chain Monte Carlo (MCMC) methods, our approach consistently delivers superior accuracy and substantial improvements in both statistical and computational efficiency, often by an order of magnitude.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T18:53:58Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Dhruv V. Patel</name>
+    </author>
+    <author>
+      <name>Jonghyun Lee</name>
+    </author>
+    <author>
+      <name>Matthew W. Farthing</name>
+    </author>
+    <author>
+      <name>Peter K. Kitanidis</name>
+    </author>
+    <author>
+      <name>Eric F. Darve</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.51147v1</id>
+    <title>When Features Need Supervision: Optimal Community Recovery via Adaptive Data Fusion under Unknown Sub-Gaussian Noise</title>
+    <updated>2026-12-31T18:50:45Z</updated>
+    <link href="https://arxiv.org/abs/2612.51147v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.51147v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In modern data analysis, a single source of noisy observations is often insufficient, making data fusion essential. In clustering, for instance, multimodal sub-Gaussian noise can split each community into sub-clusters whose grouping is unidentifiable from features alone, requiring a second source such as labels or an interaction network. Yet fusing features with a network raises a core challenge: when the noise tails are unknown, the relative reliability of the two sources cannot be calibrated in advance. We address both challenges for community detection in the Degree-Corrected Contextual Stochastic Block Model with feature dimension sublinear in sample size, where community-specific centers, covariances, and noise tails are unknown. First, we establish a supervision barrier: whereas well-separated communities under Gaussian noise allow unsupervised recovery, labels or graph edges are necessary under sub-Gaussian noise at any separation. Second, we design an efficient adaptive fusion algorithm that resolves feature ambiguity via the network or labels and calibrates the feature-to-network weight without knowing the tails or model parameters. Above a sharp threshold in a combined graph-feature signal, our algorithm achieves exact recovery without labels even when neither source alone can, and below it attains an error rate decaying exponentially in this signal with sufficient labels. We further show that when tails can be heavier than a variance-matched Gaussian, this threshold and error exponent are minimax optimal even against an oracle knowing the noise law and model parameters. In the worst case, such tails weaken the feature signal and erase the covariance-difference gains of Gaussian models, yet adapting to unknown tails with our algorithm is asymptotically costless. Our theoretical findings are validated by extensive numerical experiments.</summary>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T18:50:45Z</published>
+    <arxiv:comment>73 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="math.ST"/>
+    <author>
+      <name>Hai-Xiao Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.51048v1</id>
+    <title>Circular Topological Transforms: Geometric Chirality with Completeness</title>
+    <updated>2026-12-31T18:12:25Z</updated>
+    <link href="https://arxiv.org/abs/2612.51048v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.51048v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Geometric graphs such as point clouds, 3D shapes, and molecular conformations require representations that are both (1) \emph{$\operatorname{SE}(n)$-complete}, that representations agree if and only if they differ only by translations and rotations, and (2) \emph{chirality-aware}, that distinct geometries and their mirror images remain distinguishable. Existing approaches do not provide both properties at scale. Many $\operatorname{SE}(n)$-invariant geometric networks are limited by geometric Weisfeiler--Leman expressivity and capture chirality only locally, while popular topological directional transforms, such as the persistent homology transform (PHT), are injective (can distinguish any shape), but therefore not $\operatorname{SE}(n)$-complete. In this work, we propose \emph{Circular Topological Transforms} (CIRCUiT), a principled methodology that turns admissible injective directional transforms such as the PHT to be both $\operatorname{SE}(n)$-complete and chirality-aware on shape classes admitting an equivariant frame. Our construction organizes directional information into ordered circular scans invariant to proper rotations, whereas reflections reverse the scan on appropriate discretizations. We also show that two naive approaches (group averaging and best-directions canonicalization) to symmetrizing directional transforms will fail to detect chirality. Applying our methodology to the PHT, \textsc{Circ-PHT} achieves perfect chirality-sensitive retrieval on multiple molecular benchmarks and captures long-range chirality across all tested graph distances without the increase in graph density required by the evaluated equivariant transformer. Code is available at https://github.com/Aalto-QuML/Circuit</summary>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T18:12:25Z</published>
+    <arxiv:comment>42 pages, 8 figures, 18 tables. Accepted by ICLR 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.CG"/>
+    <author>
+      <name>Jorge Luiz Franco</name>
+    </author>
+    <author>
+      <name>Mattie Ji</name>
+    </author>
+    <author>
+      <name>Indradyumna Roy</name>
+    </author>
+    <author>
+      <name>Vikas Garg</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.50977v1</id>
+    <title>Learning While Preserving Old Predictions</title>
+    <updated>2026-12-31T17:40:33Z</updated>
+    <link href="https://arxiv.org/abs/2612.50977v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.50977v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Which weights should a model change while preserving its scores on selected old examples? We compare two update spaces at equal weight displacement. On handwritten digits, replacing one of eight protected images reverses the optimal new training loss ranking in 2,337 of 8,960 comparisons at distance 0.2. Across reversals, the smaller of the two winning margins has median 0.00257 nat. The median relative margin is 9.4%. For linear update spaces, affine scores and convex loss we bound the gain difference throughout an interval. A three-line test identifies 1,676 persistent reversals over [0.2, 1.0]. Adaptive numerical checks raise the total to 2,011. The comparisons share 40 fitted models. In 153 reversals both margins exceed 0.01 nat throughout. All 153 retain the cross-entropy ordering on held-out images at five distances, but only six retain a strict accuracy advantage at every comparison. On Qwen3-8B, a limit on target-token log-probability drift can hold on protected articles and fail on unseen ones.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T17:40:33Z</published>
+    <arxiv:comment>27 pages, 9 figures, 16 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ning Shi</name>
+    </author>
+    <author>
+      <name>Zhanguang Xu</name>
+    </author>
+    <author>
+      <name>Langyue Gao</name>
+    </author>
+    <author>
+      <name>Hassan Khodaiemehr</name>
+    </author>
+    <author>
+      <name>Chen Feng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.50958v1</id>
+    <title>Non-Identifiability of Volatility and Stochasticity: Implications for Exploration and Its Interpretation</title>
+    <updated>2026-12-31T17:28:24Z</updated>
+    <link href="https://arxiv.org/abs/2612.50958v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.50958v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the classical stationary bandit model, where each arm's latent mean is fixed over time, the joint distribution of rewards uniquely determines their decomposition into latent means and zero-mean noise. In Gaussian and Bernoulli restless bandits, the same reward process can admit a continuum of decompositions that divide reward variability between volatility, changes in the latent mean, and stochasticity, the noise around it. We show that the choice of decomposition can affect how much and how often the latent mean changes, as well as the variance and shape of its posterior, while leaving its posterior mean unchanged. In two-armed Gaussian bandits with independent noise, changing the decomposition of the same reward process can make Thompson sampling explore more and an upper confidence bound (UCB) algorithm explore less. In Bernoulli bandits, even when each arm's noise variance is held fixed, the choice of decomposition can change the behavior of Thompson sampling alone, UCB alone, both, or neither. Conversely, different exploration rules under different decompositions can induce the same joint distribution of actions and observed rewards, limiting what researchers can infer about human exploration.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T17:28:24Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yueyang Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.50951v1</id>
+    <title>Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings</title>
+    <updated>2026-12-31T17:25:12Z</updated>
+    <link href="https://arxiv.org/abs/2612.50951v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.50951v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Estimating exposure-response functions (ERFs) for continuous treatments is a central problem in causal inference. Existing methods are typically developed for a fixed treatment type and do not address few-shot settings, where a new, sparsely observed treatment is of interest. In many such settings, structured but complex multimodal attributes of the new treatment, such as text descriptions of environmental exposures or graph-structured representations of chemical properties, may be available. Pretrained foundation models, including large language and vision models, can now encode these attributes as embeddings, i.e., as low-dimensional vectors in which treatments with similar properties plausibly lie close together. Here, we study ERF estimation for a new, sparsely observed continuous treatment by borrowing information from multiple datasets involving other treatments, confounders, and outcomes. Viewing each treatment type as a task, we propose a transfer framework that combines task-specific outcome models using weights based on embeddings of treatment attributes. Our method is lightweight, interpretable, and compatible with distributed or privacy-constrained settings. A theoretical analysis characterizes how task similarity, sample size, and covariate shift determine when borrowing across tasks is beneficial. Finally, experiments on synthetic and real-world data demonstrate the effectiveness of our framework for estimating ERFs of new treatments in few-shot settings.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T17:25:12Z</published>
+    <arxiv:comment>68 pages, 13 tables, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Sophie M. Woodward</name>
+    </author>
+    <author>
+      <name>James C. Kitch</name>
+    </author>
+    <author>
+      <name>Mauricio Tec</name>
+    </author>
+    <author>
+      <name>Francesca Dominici</name>
+    </author>
+    <author>
+      <name>Claudio Battiloro</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.50934v1</id>
+    <title>Regular-to-Singular Transfer of Statistical Models: Which Statistics Should a Frozen Network Receive?</title>
+    <updated>2026-12-31T17:15:38Z</updated>
+    <link href="https://arxiv.org/abs/2612.50934v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.50934v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>When a statistical model is refitted on new data, which few numbers should it export to update a frozen pretrained network without sharing raw observations? We formulate this problem, regular-to-singular transfer (R2S), in prediction space, because the parameters of the two models are not comparable. For a ridge-regularized linear update on a shared set of unlabeled inputs, we construct $r$ summary statistics that combine the variation of the source model with the sensitivity of the recipient features. We prove that no continuous $r$-number summary has a smaller worst-case excess loss relative to the update that uses every support prediction. For updates through a monotone nonlinear decoder, we show that matching every support prediction can leave predictions on new inputs undetermined, and we derive the minimum-norm edit that attains a given set of them. In RNA-protein regressions transferred into frozen scGPT features, fewer than half of the statistics needed to reproduce the full update recovered nearly all of its fidelity in three cohorts. That full update itself captured only a small part of the change in the source model. Therefore, the main limit was the frozen readout and not the number of values sent. The decoder update also installed each of three survival models into the same scGPT checkpoint, and the installed models retained prognostic information in an external breast cancer cohort. In Pythia language models from 70M to 2.8B parameters, 32 coarse next-token counts closed part of the loss gap between an empty embedding slot and the native representation of the word at every model size.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T17:15:38Z</published>
+    <arxiv:comment>28 pages, 6 figures, 20 tables</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Yuyang Zhang</name>
+    </author>
+    <author>
+      <name>Siming Zhang</name>
+    </author>
+    <author>
+      <name>Li Wei Wang</name>
+    </author>
+    <author>
+      <name>Chunlin Ren</name>
+    </author>
+    <author>
+      <name>Weihan Xu</name>
+    </author>
+    <author>
+      <name>Xuehai Zhou</name>
+    </author>
+    <author>
+      <name>Qihuang Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.50778v1</id>
+    <title>Adaptive Experimental Design for Efficient Treatment Effect Estimation with Automatic Neyman Error Minimization and Covariate Balancing via Riesz Regression</title>
+    <updated>2026-12-31T16:01:31Z</updated>
+    <link href="https://arxiv.org/abs/2612.50778v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.50778v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study investigates efficient average treatment effect (ATE) estimation via adaptive experiments, where we can update the treatment assignment probability using the past observations in an experiment and estimate the ATE at the end of the experiment. For this task, existing studies have proposed using the Neyman allocation, which assigns treatments with probabilities proportional to the corresponding (conditional) standard deviations. In this study, we refine this approach by using Riesz regression, whose dual is known as covariate balancing. By assigning treatments while maintaining the balance, we reduce the effect of the estimation errors of the conditional variances on the treatment assignment. We measure the loss of efficiency due to the treatment assignment by the Neyman regret, which is the cumulative difference between the efficiency bounds under the treatment assignment probabilities used in the experiment and under the Neyman allocation. We show that the Neyman regret is equal to the cumulative squared error of the Riesz representer weighted by the conditional variances. Then, we bound the expected Neyman regret of our design, where the order of the bound depends on the smoothness of the ratio of the conditional standard deviations, and it can be smaller than the order of the expected Neyman regret when we directly assign treatments with the same estimated Neyman allocation. Finally, we show the asymptotic normality and efficiency of the adaptive augmented inverse probability weighting (A2IPW) estimator and the regression adjustment estimator and discuss how covariate balancing depends on the heterogeneity of the treatment effect.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T16:01:31Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Masahiro Kato</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.50684v1</id>
+    <title>Which Response Should We Label? Evaluating Best-of-$N$ Across Generation Budgets</title>
+    <updated>2026-12-31T15:22:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.50684v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.50684v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Best-of-$N$ inference selects the highest-scoring response from $N$ candidates, but evaluating how accuracy scales with $N$ is costly when verification requires human judgment. Given a ranked candidate pool for each question, we study which single response to verify so that the same labels accurately estimate the entire curve. Using each rank's winning probability across budgets, we set fixed verification probabilities before labeling and reweight observed labels or prediction residuals for unbiased estimation. Among unbiased estimators in a rank-only population model with binary labels, active verification reduces the labels required for a given worst-case per-budget variance from linear to logarithmic in the pool size, with a matching lower bound even for adaptive strategies. We also design a precomputed mixture of Best-of-\(k\) selection rules over logarithmically many subset sizes that attains the optimal logarithmic rate. Experiments on mathematical reasoning and news summarization show substantial precision gains over uniform verification at the same labeling cost.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T15:22:21Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Kang Liu</name>
+    </author>
+    <author>
+      <name>Jianchen Hu</name>
+    </author>
+    <author>
+      <name>Yang Liu</name>
+    </author>
+    <author>
+      <name>Biao Yuan</name>
+    </author>
+    <author>
+      <name>Suyan Li</name>
+    </author>
+    <author>
+      <name>Siqi Xiong</name>
+    </author>
+    <author>
+      <name>Wei Peng</name>
+    </author>
+    <author>
+      <name>Changwen Huang</name>
+    </author>
+    <author>
+      <name>Yonglan Yang</name>
+    </author>
+    <author>
+      <name>Bohao Qu</name>
+    </author>
+    <author>
+      <name>Haiyan Yin</name>
+    </author>
+    <author>
+      <name>Zhan Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.50395v1</id>
+    <title>More Steps Do Not Help: Overcoming Sampling Bias in Time-Series Diffusion Models</title>
+    <updated>2026-12-31T12:44:01Z</updated>
+    <link href="https://arxiv.org/abs/2612.50395v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.50395v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fast solvers for time-series diffusion models aim to match samplers of hundreds of steps in about 20 network evaluations. Across six model families and eleven data sets, we find that the best fast solver already does, yet in four families both it and the long samplers miss the mean and the power spectrum of real data. The main cause is that the sampling states drift away from the noised training data, whose mean and spectrum are known exactly. Forward-Marginal Calibration (FMC) steers the states back to these values without retraining or extra network evaluations per sample, and FMC+ also corrects the final output. With 20 evaluations, FMC lowers Context-FID, a distance to real data, by 60% to 74% relative to full-length deterministic samplers in the four families. On 110 newly trained models, FMC+ lowers it by 59% relative to the uncalibrated solver.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T12:44:01Z</published>
+    <arxiv:comment>23 pages, 17 figures, 12 tables. Code: https://github.com/lixus7/FMC</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Du Yin</name>
+    </author>
+    <author>
+      <name>Estrid He</name>
+    </author>
+    <author>
+      <name>Julián Jerónimo Bañuelos</name>
+    </author>
+    <author>
+      <name>Yang Yang</name>
+    </author>
+    <author>
+      <name>Feng Hu</name>
+    </author>
+    <author>
+      <name>Yuchen Luo</name>
+    </author>
+    <author>
+      <name>Yue Tan</name>
+    </author>
+    <author>
+      <name>Hao Xue</name>
+    </author>
+    <author>
+      <name>Stephan Sigg</name>
+    </author>
+    <author>
+      <name>Flora Salim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.50299v1</id>
+    <title>The Price of Switching and Adaptation in Sequential Predictive Audits</title>
+    <updated>2026-12-31T11:45:55Z</updated>
+    <link href="https://arxiv.org/abs/2612.50299v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.50299v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>How fast an audit can detect a change depends on two quantities. How long can a legal null imitate the changed stream? How much of the required waiting time can fall on the rare histories that survive without an alarm? We answer both questions for audits that compare free predictions with predictions using paid information. Even with full feedback, a mean false-alarm constraint permits a square-root cost for switches among free predictors, while switches among paid predictors cost linearly. Protecting every deadline restores a linear cost on both sides. We give matching delay bounds across purchase budgets, identify when randomization is essential, and determine how the smallest target gain controls the price of adaptation. With independent rows we also quantify how far statistical identifiability can precede useful detection.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T11:45:55Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Yuyang Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.50266v1</id>
+    <title>Cross-modal drifting</title>
+    <updated>2026-12-31T11:21:09Z</updated>
+    <link href="https://arxiv.org/abs/2612.50266v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.50266v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Learning a conditional distribution from paired modalities can be challenging when each source observation has only one observed target. For conditional drifting, using that single paired target as the empirical target specifies a point mass rather than the population-conditional. We introduce cross-modal drifting (CMD), a framework that constructs a conditional target proxy from the paired targets of nearby source observations, weighted by their source-space proximity. A drifting field trains the generator to match this proxy. We evaluate both the original and kernel-gradient drifting fields, with optional smoothing of the proxy using local target-space covariance. The resulting generator produces each sample in a single network evaluation, with no neighborhood retrieval required at inference. On the biological benchmarks, CMD variants achieve the lowest mean Energy Score among the evaluated methods, with the best field depending on the dataset. A component ablation supports the benefits of the proposed conditional proxy and, in most settings, of local covariance smoothing.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T11:21:09Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Felipe Colombelli</name>
+    </author>
+    <author>
+      <name>Jen-Hung Wang</name>
+    </author>
+    <author>
+      <name>Kevin Smith</name>
+    </author>
+    <author>
+      <name>Gisele Miranda</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.50244v1</id>
+    <title>Gaussian approximation for covariance-mixture posteriors</title>
+    <updated>2026-12-31T11:03:19Z</updated>
+    <link href="https://arxiv.org/abs/2612.50244v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.50244v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the joint posterior of a regression mean vector under a Gaussian prior with a fixed number of unknown covariance scales. We identify a spectral ratio that determines the accuracy of both posterior moment matching and the Kass--Steffey Gaussian approximation. Its numerator sums squared residual eigenvalues on the prior support. Its denominator measures posterior curvature in the scales. Under interior scale conditions, both total variation errors vanish exactly when the ratio vanishes. At bounded ratios, their leading error is a Gaussian comparison involving the mean and covariance scores. When the ratio diverges, the posterior separates from every Gaussian, although moment matching remains accurate for projections of dimension smaller in order than the scale curvature. For quadratic credible regions, we identify the weights most sensitive to scale uncertainty and derive a quantile correction. We characterize when corrected regions also have nominal frequentist coverage. Applications include replicated variance components and a width threshold for Gaussian-readout networks. Simulation code is available on https://github.com/meazz2/gaussian-cov-mixtures.</summary>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T11:03:19Z</published>
+    <arxiv:primary_category term="math.ST"/>
+    <author>
+      <name>Emilio Porcu</name>
+    </author>
+    <author>
+      <name>Mohammed El-Amine Azz</name>
+    </author>
+    <author>
+      <name>Antonello Maruotti</name>
+    </author>
+    <author>
+      <name>Marcos López De Prado</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.50236v1</id>
+    <title>How Much Is Left to Learn? Predicting Model Accuracy Beyond the Learning Curve</title>
+    <updated>2026-12-31T10:54:43Z</updated>
+    <link href="https://arxiv.org/abs/2612.50236v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.50236v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>How much would a forecasting model gain from a longer history or more observations per period? We estimate this learning surface from a small labelled pilot. For the population squared bias of ridge regression, we prove a sharp stability exponent for extrapolation. Two such curves can agree to within 0.3% of signal energy throughout the observed range yet differ by 29% at a sixteenfold reduction in penalty. Products of pilot outcomes provide a second source of information. For learners linear in the labels, three types of conditional second moments determine squared prediction risk. We give a rate-optimal estimator of the reduction in ridge bias squared for a known spectrum and independent Gaussian period summaries. To evaluate nonlinear learners, we use these moments to generate equal-difficulty twins and train the learner itself at each target size. In two retrospective evaluations on 27 panels, the twins predict the rolling-test R^2 of ridge regression, boosted trees and a neural network with about half the error of seven curve-based baselines. They select the best learner in 75% of cases, compared with 67% for the strongest baseline. The advantage extends to a transformer on raw histories and to four other pilot sizes.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T10:54:43Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zhiyan Wang</name>
+    </author>
+    <author>
+      <name>Xinyi Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.50218v1</id>
+    <title>$μ$AP: Feature Learning with Standard Attention in the Infinite-Width Limit</title>
+    <updated>2026-12-31T10:46:40Z</updated>
+    <link href="https://arxiv.org/abs/2612.50218v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.50218v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The maximal update parametrization ($μ$P) enables hyperparameter transfer from smaller to wider neural networks (Yang &amp; Hu, 2021; Yang et al., 2021). It scales initial weights and learning rates with width to control signal propagation both at initialization and during training. In Transformers, however, the original $μ$P formulation uses the attention multiplier $1/n$---i.e., $q^{\mathsf{T}}k/n$, where $n$ is the head dimension---rather than the standard multiplier $1/\sqrt{n}$ (Vaswani et al., 2017) to keep attention logits bounded. For single-layer attention trained by SGD, we show that the criteria used to derive $μ$P uniquely select $1/n$, whereas under the same stability criterion, $1/\sqrt{n}$ scaling forces changes in the input representation to vanish as $n$ grows. To extend $μ$P beyond $1/n$ scaling, we propose the generalized Maximal Feature Learning Principle (generalized $μ$-Principle), which relaxes the requirements on query and key scales and on the contributions of weight updates to attention logits. The resulting $μ$-attention parametrization ($μ$AP) covers all multipliers $n^{-γ}$ with $0\leγ\le1$ and recovers $μ$P at $γ=1$. At $γ=1/2$, $μ$AP enables maximal feature learning as in $μ$P by reducing the scale of queries and keys. The generalized $μ$-Principle also recovers $μ$P for deep MLPs and gives sufficient scaling conditions for deep Transformers. We conduct extensive synthetic experiments to support these theoretical findings.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.dis-nn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T10:46:40Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Tansheng Zhu</name>
+    </author>
+    <author>
+      <name>Jian Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.50207v1</id>
+    <title>Ridge Canonical Correlation Analysis in High Dimensions: Optimality and Tuning</title>
+    <updated>2026-12-31T10:36:43Z</updated>
+    <link href="https://arxiv.org/abs/2612.50207v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.50207v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Canonical correlation analysis (CCA) seeks linear combinations of two sets of variables with maximum population correlation. When both dimensions grow in proportion to the sample size, the fitted combinations can have high training correlation but much lower correlation on new observations. We study how to tune ridge CCA to maximize the squared population correlation of the fitted combinations. We consider a Gaussian model with identity marginal covariances and one nonzero population canonical correlation strictly below one. For each fixed pair of positive penalties, we derive the limiting squared correlation. This limit is positive precisely when the largest generalized eigenvalue of ridge CCA separates from the upper edge of the noise spectrum. We identify oracle penalties that attain sharp asymptotic Bayes and minimax bounds on expected squared population correlation. We estimate the squared population correlation by correcting the covariance matrix of the fitted scores without sample splitting or refitting. For Gaussian data with general covariance, the estimate is uniformly consistent on compact sets of positive penalties under eigenvalue separation. In the one-pair model, the smoothed estimate remains uniformly consistent at the noise edge if the bandwidth tends to zero sufficiently slowly. Maximizing the smoothed estimate attains the oracle limit on increasingly dense grids in a compact set containing the limiting oracle penalties in its interior. Simulations and an analysis of handwritten digits illustrate how the correction can improve estimation even when different tuning rules yield similar performance. Lean 4 proofs of all theoretical results are available at https://pratikpatil.io/lean/ridge-cca/</summary>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T10:36:43Z</published>
+    <arxiv:comment>86 pages, 16 figures, 8 tables</arxiv:comment>
+    <arxiv:primary_category term="math.ST"/>
+    <author>
+      <name>Pratik Patil</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.50175v1</id>
+    <title>A Foundation Model for Two-Sample Testing</title>
+    <updated>2026-12-31T10:11:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.50175v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.50175v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The power of a two-sample test depends on how observations are compared. Most existing tests fix this comparison in advance and miss differences it does not capture, or learn it from part of the sample, which leaves fewer observations for the test. They also rarely show how the distributions differ. Both limitations can be addressed with simulated data, whose distributions are known. We therefore pool the two samples of each simulated data set and train a neural network to distinguish the true division of the observations from random ones. We show that the network that does this best gives the permutation test with the highest average power. The resulting foundation model, TWINS (TWo-sample INference with Synthetic pretraining), needs no further training on new data. It uses the whole sample and controls the type I error in finite samples, even if the data differ from the simulated ones. After a rejection, it estimates the type of difference, the variables involved and the size of the difference on a scale from zero to one. On a benchmark with many types of difference, TWINS retains power for all of them and has the highest average power among the tests compared.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T10:11:52Z</published>
+    <arxiv:comment>35 pages, 6 figures, 3 tables. Project page: https://twins-test.github.io</arxiv:comment>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Guojun Zhu</name>
+    </author>
+    <author>
+      <name>Chaoqi Wu</name>
+    </author>
+    <author>
+      <name>Mingshuo Liu</name>
+    </author>
+    <author>
+      <name>Zexi Cai</name>
+    </author>
+    <author>
+      <name>Doudou Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49978v1</id>
+    <title>Semi-Supervised Policy Learning with Surrogate Outcomes</title>
+    <updated>2026-12-31T07:32:11Z</updated>
+    <link href="https://arxiv.org/abs/2612.49978v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49978v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study semi-supervised policy learning in randomized experiments. With a surrogate outcome observed for everyone and the primary outcome verified only for a random subsample, we ask how many verifications are needed to attain a given expected welfare loss. We derive matching minimax bounds showing that additional surrogate records can reduce the verification sample size for policy learning without improving the rate for estimating the conditional average treatment effect on the primary outcome. Such savings can arise when the optimal rule compares the treatment effect on the surrogate outcome with a threshold determined by a few covariates and when mistakes near that threshold incur little loss. Regression on the estimated surrogate conditional means in each arm can yield further savings when those means accurately predict effect sizes, but misspecification can shift the fitted threshold. We therefore propose prediction-powered offline policy learning (PPOL), which uses held-out verified outcomes to choose between regression and direct welfare maximization. PPOL attains the better of the two rates for welfare loss up to a logarithmic factor that is sometimes unavoidable. We illustrate these results in simulations and applications to advertising and video recommendation.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T07:32:11Z</published>
+    <arxiv:comment>92 pages, including 57 pages of supplementary material</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Yiyan Huang</name>
+    </author>
+    <author>
+      <name>Yile Jiang</name>
+    </author>
+    <author>
+      <name>Xing Yan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49947v1</id>
+    <title>Understanding Generalization and Memorization in Diffusion Models through Feature Learning</title>
+    <updated>2026-12-31T07:09:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.49947v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49947v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Understanding the interplay between generalization and memorization is a central problem in diffusion models. Recent studies have investigated the transition from generalization to memorization during training, but existing analyses have largely focused on fixed-feature or effectively linearized settings. How diffusion models learn features that shape generalization and memorization remains poorly understood. In this work, we address this gap by analyzing the training dynamics of a softmax network trained by denoising score matching on samples from a nonzero-mean Gaussian distribution. We show that training undergoes a generalization-to-memorization transition characterized by two qualitatively distinct stages of feature learning. In the first stage, gradient descent induces ``feature condensation'': all trainable feature vectors concentrate around a single direction aligned with the Gaussian mean, enabling the network to recover the population score function and achieve good generalization. As training progresses, gradient descent drives ``feature specialization'': features separate to fit individual training samples, collectively approximating the empirical score. This yields vanishing training loss but non-vanishing excess test loss, marking the transition to memorization. Our results provide theoretical insight into how learned features govern the transition between generalization and memorization in diffusion models.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T07:09:29Z</published>
+    <arxiv:comment>141 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Lyumin Wu</name>
+    </author>
+    <author>
+      <name>Yuan Cao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49904v1</id>
+    <title>Geometric Transfer Beyond a Common Feature Space: Statistical Estimation under Heterogeneous Federated Domain Generalization</title>
+    <updated>2026-12-31T06:39:30Z</updated>
+    <link href="https://arxiv.org/abs/2612.49904v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49904v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As statistical studies span increasingly diverse populations, integrating data from multiple domains has become growing important for estimating models that generalize to unseen domains. Estimation is difficult when data remain local and vary in both feature space and distribution. We call this new statistical problem heterogeneous federated domain generalization (HFDG) and study it under generalized linear mixed-effects models (GLMMs), which naturally accommodate diverse responses and correlated observations. We propose the Adaptation and Riemannian Comparison (ARC) distance, a new measure that effectively quantifies differences across heterogeneous domains on a common statistical scale. We further develop HFDG-GLMMs, a federated algorithm that exploits heterogeneity itself as a statistical basis for generalization to unseen domains by capturing systematic variation that no single domain can reveal. We develop a comprehensive statistical theory establishing the existence and consistency of the shared geodesic structure and its restricted Fréchet barycenter. Beyond minimax rate optimality and asymptotic normality, our analysis reveals a fundamental limit on estimation accuracy imposed by the effective number of sources. Specifically, we derive the curvature--radius bound quantifying how intrinsic model geometry affects generalization to unseen domains. Extensive experiments with simulations and real data studies demonstrate the predictive accuracy and communication efficiency of HFDG-GLMMs.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T06:39:30Z</published>
+    <arxiv:comment>45 pages, 8 figures, including supplementary material</arxiv:comment>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Shusen Yang</name>
+    </author>
+    <author>
+      <name>Jie Shen</name>
+    </author>
+    <author>
+      <name>Yifan Sun</name>
+    </author>
+    <author>
+      <name>Zongben Xu</name>
+    </author>
+    <author>
+      <name>Jianqing Fan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49834v1</id>
+    <title>The Euclidean distance degree of lightning self-attention</title>
+    <updated>2026-12-31T05:40:34Z</updated>
+    <link href="https://arxiv.org/abs/2612.49834v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49834v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We use classical complex algebraic geometry to compute the Euclidean distance degree of the decision boundary of a lightning self-attention layer with scalar rank-one weights, for every number of tokens $t$ and embedding dimension $d$. For general weights with nonzero readout bias, and the Frobenius metric, it is $3$, $9$ and $12$ for $t=1$, and $7$, $17$ and $20$ for $t\ge2$, where $d=1$, $d=2$ and $d\ge3$ respectively, in agreement with the numerical computations of Alexandr, Duan and Montúfar. Our strategy is to consider the projective closure of the boundary and to analyse the singularities and Euler characteristic of the locus added at infinity, allowing an application of the Euler characteristic formula of Maxim, Rodriguez and Wang.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T05:40:34Z</published>
+    <arxiv:comment>34 pages</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>Scott Mullane</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49820v1</id>
+    <title>Online Learning with Semiparametric Stochastic Approximation</title>
+    <updated>2026-12-31T05:28:09Z</updated>
+    <link href="https://arxiv.org/abs/2612.49820v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49820v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study online estimation and inference using stochastic gradient descent (SGD) for semiparametric models where observations arrive sequentially. The model combines a finite-dimensional parameter of interest with an infinite-dimensional nuisance function approximated by a sieve whose dimension may grow over time. We propose a semiparametric SGD (Semi-SGD) algorithm based on a zero-padding scheme that preserves the prediction-space geometry when new basis functions are introduced. At a common terminal sieve dimension, we derive prediction risk bounds of the same order for the padded estimator and the non-padded benchmark, which holds the sieve dimension fixed within each run, under their respective regularity conditions. For both schemes, we establish asymptotic normality for smooth scalar functionals of the semiparametric parameter and show that the online multiplier bootstrap yields asymptotically valid confidence intervals at predetermined horizons.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T05:28:09Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Mingli Chen</name>
+    </author>
+    <author>
+      <name>Han Hong</name>
+    </author>
+    <author>
+      <name>Ye Luo</name>
+    </author>
+    <author>
+      <name>Zhengyu Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49791v1</id>
+    <title>Replay Boosting: Learning to Update Forecasts under Shared Shocks</title>
+    <updated>2026-12-31T04:55:02Z</updated>
+    <link href="https://arxiv.org/abs/2612.49791v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49791v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>When outcomes arrive at different times, how much history do we need to learn from the first reports? For linear updates with a common period Gram matrix, we express the value of a starting rule in equivalent periods of data and give a matching minimax bound up to a constant under aligned Gaussian shocks. Replay boosting starts from a covariance filter, learns its errors by masking historical outcomes, and combines the correction with a tabular foundation model as periods close. On 18 panels with only 20 training periods, the filter and replay trees alone incur 5.6% more squared error than TabICLv2 and 8.2% more than TabPFN-3.5, motivating the use of these models as components. On 28 separate held-out panels across eight fields, replay boosting reduces pooled normalized squared error by 4.4% relative to TabICLv2 and 3.6% relative to TabPFN-3.5, using the same foundation predictions in each paired comparison. The gains reach 6.7% and 5.6%, respectively, with full training histories.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T04:55:02Z</published>
+    <arxiv:comment>25 pages, 22 charts and 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zhiyan Wang</name>
+    </author>
+    <author>
+      <name>Xinyi Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49787v1</id>
+    <title>When More Entities Are Not More Data: Shared-Surprise Regression for Noisy Cross-Sections</title>
+    <updated>2026-12-31T04:51:33Z</updated>
+    <link href="https://arxiv.org/abs/2612.49787v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49787v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>How much does a wider cross-section tell us about the next one? Stocks, sensors and shops can share a shock that changes which features predict their outcomes. In a balanced linear Gaussian model, the minimax squared error for estimating the response map is inversely proportional to the effective step count $TN/(N+N^{*})$, where $T$ counts steps, $N$ counts entities per step and $N^{*}$ is a noise variance ratio. Additional entities thus have diminishing value. In an exploratory stock experiment, a proxy for this ratio fits learning curves for rank correlation better than the observation count. We propose shared-surprise regression (SSR). A split-sample objective teaches an encoder which features carry a response. Gaussian process regression predicts how that response varies across steps. Across eleven countries reserved for evaluation, SSR reached a mean daily rank correlation of .0902 against .0851 for the strongest of six tested rivals. The models used historical data from these countries. On ten public panels, SSR improved mean rank correlation by .0216 over a constant response. In a retrospective comparison, averaging the ranks from SSR and a tree model with step features outperformed the tree alone on all ten panels (.6667 vs. .6629 on average).</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T04:51:33Z</published>
+    <arxiv:comment>18 pages, 2 figures, 14 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zhiyan Wang</name>
+    </author>
+    <author>
+      <name>Xinyi Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49757v1</id>
+    <title>Copulas for Explainable AI -- From Scenario-Specific Sensitivity to Distribution-Based Explainability</title>
+    <updated>2026-12-31T04:21:54Z</updated>
+    <link href="https://arxiv.org/abs/2612.49757v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49757v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Understanding how simultaneous changes in dependent input variables affect the behaviour of artificial intelligence systems remains a central challenge in explainable artificial intelligence (XAI).
+  This paper proposes a model-agnostic framework for global explainability based on a copula representation of the joint input--output distribution of a frozen predictive model. Once estimated from archived input--output observations, this representation supports repeated scenario-specific explanation queries without requiring additional evaluations of the original model, subject to adequate statistical coverage and regularity conditions.
+  The framework enables the analysis of isolated and simultaneous input variations, their effects on output distributions, and the resulting changes in individual decisions. We demonstrate theoretically that reduced input--output distributions and conventional sensitivity indices may contain insufficient information to identify scenario-specific decision changes.
+  Furthermore, we establish conditions for statistically reliable interpolation and derive a conservative hypothesis test for decision-switching probabilities under valid approximation bounds. The framework requires no knowledge of the internal architecture of the underlying predictive model and accommodates alternative estimation techniques for the joint distribution.
+  A synthetic example involving income and work experience illustrates the proposed methodology and its practical implementation using a rank-based checkerboard estimator.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T04:21:54Z</published>
+    <arxiv:comment>36 pages, 4 figures, 9 tables, 2 appendices. Python replication code included as an ancillary file</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Vahidin Jeleskovic</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49660v1</id>
+    <title>A Coupled-Graph Theory of Foundation-Model Post-Training: Composition, Self-Training, and Inference</title>
+    <updated>2026-12-31T03:10:54Z</updated>
+    <link href="https://arxiv.org/abs/2612.49660v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49660v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The order of two fine-tuning stages can change a model's predictions. When a model generates its own training data, each update also changes the distribution that drives the next one. We represent these dependencies in a graph whose interventions read and write four components of a deployed system: parameters, data, activation interventions, and inference configuration. We use this representation to analyse composition, self-training, and inference. For two short training stages, a Lie bracket determines the leading change in logits under order reversal. In the linearised squared-loss regime with a common interpolating solution, we derive the order gap at every training horizon and express forgetting through the cross-task tangent kernel. Under exact imitation, repeated filtering reweights the base distribution by successive powers of the acceptance probability. We bound how much a rare output can gain in probability and distinguish this from preservation of support. For a local quadratic model with zero within-round curvature, we derive a spectral threshold for stability under a fixed KL anchor. The threshold is invariant to a full-row-rank inner computation when the state-space Fisher information and feedback Jacobian are held fixed. For inference, we derive a selective retrieval rule, an information bound on closed-book search, and a break-even deployment volume for trading training cost against per-query compute. We classify twenty-two interventions and propose twelve testable predictions. Numerical checks illustrate selected identities. Empirical tests on foundation models are left to future work.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-31T03:10:54Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Tahir Qasim Syed</name>
+    </author>
+    <author>
+      <name>Behraj Khan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49490v1</id>
+    <title>What Top-10 Checks Miss: Calibrating Retriever Upgrades Across Context Budgets</title>
+    <updated>2026-12-30T23:39:36Z</updated>
+    <link href="https://arxiv.org/abs/2612.49490v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49490v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A retriever upgrade can improve average retrieval effectiveness while moving relevant evidence beyond the context available to a downstream application. This creates a problem for services that supply the same ranking to applications with different context budgets. We use conformal risk control to calibrate a query-level choice between the incumbent and candidate rankings. The policy treats the loss of a previously successful retrieval at any evaluated depth as a regression. On Natural Questions, evaluation at the largest cutoff missed most regressions at smaller budgets. Joint calibration reduced these losses and preserved more retrieval utility than random switching at similar observed risk, although empirical risk narrowly exceeded the target. In an exploratory question-answering study, the policy preserved more previously correct answers than unrestricted replacement while retaining much of its accuracy gain.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T23:39:36Z</published>
+    <arxiv:comment>4 pages, 3 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Muhammad Aimal Rehman</name>
+    </author>
+    <author>
+      <name>Chi-Kuang Yeh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49485v1</id>
+    <title>Regret-Minimax Clipping under Unknown Gradient Noise</title>
+    <updated>2026-12-30T23:29:38Z</updated>
+    <link href="https://arxiv.org/abs/2612.49485v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49485v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study how a first-order optimizer should turn noisy observations into bounded coordinate steps when the noise scale is unknown, and give a regret-minimax theory. With a known scale, the one-observation value is $1/2$, attained by clipping; with an unknown scale, it is $1$ for one observation and $3\sqrt{3}/8$ for two i.i.d. observations. The scale-free paired response $(X+Y)/(|X|+|Y|)$ attains the two-observation value and gives $1/2$ under symmetric noise, while the minimax rule is not unique: under heterogeneous symmetric noise the paired response progresses where $\operatorname{sign}(X+Y)$ stalls. An asymmetry barrier holds: every known-scale minimax rule lies in a quadratic band, and a single two-point skew law makes all such rules point uphill for gradients below $(\sqrt{5}-2)σ$, with an odd soft clip attaining the threshold. Extending the regret criterion to spectral constraints, we derive a minimax row-preconditioned polar update under uncertainty about row signs. Scale invariance and monotonicity characterize a family of power-law preconditioners, motivating Rhea, a row-wise RMS-preconditioned Muon optimizer. In a 100M-parameter BPE TinyStories study with three seeds, Rhea reaches 1.2030 at 1B tokens versus 1.2077 for Muon and 1.2450 for AdamW, and is lowest at both the 500M and 1B checkpoints.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T23:29:38Z</published>
+    <arxiv:comment>24 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Elioth Sanabria</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49484v1</id>
+    <title>An Empirical Study of Hybrid Retrieval Gains under Conformal Filtering</title>
+    <updated>2026-12-30T23:25:59Z</updated>
+    <link href="https://arxiv.org/abs/2612.49484v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49484v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hybrid retrieval can elicit more answers from a language model than dense retrieval alone. How many of those gains reach users when a conformal filter can withhold an answer? We study this question in retrieval-augmented generation by separating initial abstentions from answers suppressed after generation. Across question answering benchmarks, hybrid retrieval generally retains an advantage in answer rate over dense retrieval, although the gap narrows at the strictest factuality target. On NewsQA, the filter removes enough hybrid answers to reverse the ranking at the greater retrieval depth. This reversal is sensitive to the calibration split. An exploratory replication with Claude preserves the aggregate advantage but does not reproduce the reversal. BM25 remains competitive with both approaches. Tracking answers through generation and filtering reveals where a retrieval advantage diminishes, disappears or changes direction.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T23:25:59Z</published>
+    <arxiv:comment>5 pages, 3 tables, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Muhammad Aimal Rehman Chi-Kuang Yeh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49447v1</id>
+    <title>Wasserstein guarantees for DDIM with randomized score estimators</title>
+    <updated>2026-12-30T22:53:11Z</updated>
+    <link href="https://arxiv.org/abs/2612.49447v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49447v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study two discretizations of the Ornstein--Uhlenbeck probability flow ODE with randomized score estimators. We bound the Wasserstein distance of order two between the target and the output law of each sampler. Our condition on the conditional covariance allows both singular and multimodal targets. We construct a time grid on which, at fixed dimension, the joint contribution of initialization, early stopping and discretization is of order $K^{-1}$ for exponential Euler and $K^{-2}$ for exponential Heun. Here $K$ is the number of steps and both schemes integrate the estimated score exactly in time at fixed positions. Under a common error bound allowing growth inversely proportional to the remaining time, the bias and centered error enter with factors $\log K$ and $(\log K)/\sqrt K$, respectively, provided the error propagation factor stays bounded.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T22:53:11Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Elen Vardanyan</name>
+    </author>
+    <author>
+      <name>Arnak Dalalyan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49434v1</id>
+    <title>Functional ANOVA Regression with a Frozen Tabular Foundation Model</title>
+    <updated>2026-12-30T22:39:16Z</updated>
+    <link href="https://arxiv.org/abs/2612.49434v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49434v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We use a frozen tabular foundation model, Kumo Small, to build a regression model whose predictions can be read directly from a set of curves and surfaces. Each call to Kumo uses one or two predictors. Functional analysis of variance separates the main effects from the pairwise interactions under a product reference distribution. The fitted functions give the contribution of each term to an individual score. They also give exact Shapley values and each predictor's share of the fitted score variance. We compare joint estimation of the coefficients with successive fitting of residuals. In simulations with correlated predictors, errors in individual curves often offset one another. Prediction error changed little even when the model assigned too much importance to one predictor and too little to another. Allowing interactions improved predictions of California house values and made little difference to average log loss on the Wisconsin breast cancer data. Unrestricted Kumo had lower average test loss in both applications.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T22:39:16Z</published>
+    <arxiv:comment>27 pages, 2 figures, 10 tables</arxiv:comment>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Agus Sudjianto</name>
+      <arxiv:affiliation>KnowlytiX.ai</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Aijun Zhang</name>
+      <arxiv:affiliation>StatSoft.org</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49406v1</id>
+    <title>Asymptotic (in)consistency of the method of mixtures and Bayesian plug-in betting</title>
+    <updated>2026-12-30T22:09:22Z</updated>
+    <link href="https://arxiv.org/abs/2612.49406v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49406v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The method of mixtures and the plug-in method are two standard ways to construct test supermartingales. We examine the asymptotic (expected) growth rates of the mixture supermartingale and various Bayesian plug-in supermartingales. Under some fairly standard regularity conditions, we find that the asymptotic (expected) growth rate of the mixture supermartingale is equal to the essential supremum of the e-power. Under the same conditions, neither the posterior mode plug-in nor the posterior mean plug-in matches this growth rate in general. The posterior mode plug-in supermartingale matches this growth rate whenever the density of the prior is bounded and the posterior mean plug-in supermartingale matches this growth rate whenever certain superlevel sets of the e-power function are convex.</summary>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T22:09:22Z</published>
+    <arxiv:comment>54 pages</arxiv:comment>
+    <arxiv:primary_category term="math.ST"/>
+    <author>
+      <name>Hamish Flynn</name>
+    </author>
+    <author>
+      <name>Martin Larsson</name>
+    </author>
+    <author>
+      <name>Aaditya Ramdas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49379v1</id>
+    <title>Neural Measure Spaces for Bayesian Inverse Problems in Infinite Dimensions</title>
+    <updated>2026-12-30T21:40:46Z</updated>
+    <link href="https://arxiv.org/abs/2612.49379v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49379v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work we introduce neural measure spaces generated by neural operators, and we use them to approximate probability measures on infinite-dimensional spaces arising in Bayesian inverse problems for partial differential equations with random field parameters. Neural measures are parametrised families of probability measures obtained as push-forwards of a reference measure through neural network maps. When the random input is itself a function, the networks are replaced by neural operators, which are viewed as a tool of learning functions between infinite-dimensional spaces. The resulting neural measure spaces are defined independently of the specific equation, loss or surrogate, and can be used as general approximation spaces of probability measures. We show that they are expressive enough, and that estimates for function learning in infinite dimensions provide error control in Wasserstein distances. As a key application, we consider the Bayesian framework for inverse problems: an appropriate functional of the forward problem is minimised over the neural measure space, without solver data, and the resulting neural measure provides a surrogate for the likelihood. We estimate the error of the corresponding posteriors in terms of the training loss. The neural measure spaces are independent of the specific problem, and can be used in other inference tasks.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T21:40:46Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Georgios Arampatzis</name>
+    </author>
+    <author>
+      <name>Masoumeh Dashti</name>
+    </author>
+    <author>
+      <name>Stylianos Katsarakis</name>
+    </author>
+    <author>
+      <name>Charalambos Makridakis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49371v1</id>
+    <title>A Fast Algorithm for the Most Influential Subset Selection Problem</title>
+    <updated>2026-12-30T21:30:47Z</updated>
+    <link href="https://arxiv.org/abs/2612.49371v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49371v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robustness to small changes in training data is a key aspect of machine learning model trustworthiness. One way to assess such robustness is by the most influential subset selection (MISS) problem. MISS seeks a subset of $k$ training samples whose removal yields the largest change to the model. Several methods have been derived to approximately solve the MISS problem. Influence-function-based methods are relatively fast but potentially inaccurate. Greedy methods, such as 1-GREEDY, provide state-of-the-art results but are much slower due to multiple model refittings. We propose greedy influence function screening (GIFS): an algorithm that combines both approaches. At each iteration, GIFS retrains the model only on the top few samples with the highest influence function scores. We propose data-driven rules for the number of top samples to retain, that still match the accuracy of 1-GREEDY. Theoretically, we prove that under suitable assumptions, GIFS recovers the removal set of 1-GREEDY, potentially with much fewer refittings. Empirically, across several datasets, GIFS is as accurate as 1-GREEDY and in several cases outperforms it, while being one to two orders of magnitude faster.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T21:30:47Z</published>
+    <arxiv:comment>25 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Tom Weiner</name>
+    </author>
+    <author>
+      <name>Eyar Azar</name>
+    </author>
+    <author>
+      <name>Boaz Nadler</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49199v1</id>
+    <title>Sufficient Conditions for the Identifiability of Exponential-Family Recognition-Parametrised Models</title>
+    <updated>2026-12-30T19:00:45Z</updated>
+    <link href="https://arxiv.org/abs/2612.49199v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49199v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For animals and other agents that experience their environments only through their senses, the most relevant properties of the world are rarely directly measurable. Instead, they must be discovered and tracked from sensory inputs. Statistically, the objects of interest are therefore latent variables, recoverable only through their influence on the direct observations. Thus, the question of whether or not they can be discovered reliably is tightly related to that of statistical identifiability, a property that has been challenging to demonstrate in complex nonlinear models without strong parametric assumptions. This note establishes broad conditions under which latent variables can be identified from their influence on multiple observations, when the statistical model is recognition-parametrised; that is, when the model is defined by parametrised conditionals on the latent given individual observations, rather than through the generative onditionals. Specifically, suppose that a latent variable is reflected in at least three conditionally independent observations; that the recognition distributions lie in a common finite-dimensional exponential family; and that each observation is informative enough to move the recognition parameters over an open set. Then the latent is identifiable up to a natural affine equivalence of the family, with the dimensionality and form of that family themselves determined by the data. The dependence of the recognition parameters on each observation may be an arbitrary continuous function, and no constraint is placed on variability in the observations that is independent of the latent, such as noise. The result adds to the mathematical foundations needed to understand how the structure of the world may be learnt from sparse and noisy sensory observations.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T19:00:45Z</published>
+    <arxiv:comment>15 pages</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Maneesh Sahani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49124v1</id>
+    <title>Optimizing Differentially Private Inference for Heterogeneous Data Partitions</title>
+    <updated>2026-12-30T18:52:35Z</updated>
+    <link href="https://arxiv.org/abs/2612.49124v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49124v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual observations and adds Laplace noise calibrated to the transformation's range. As the number of independent centers grows with fixed proportions of each $(n_i,\varepsilon_i)$ pair, we maximize local asymptotic power over the transformations and the weights in a weighted-sum test. The optimum clips observations at center-specific thresholds and weights the privatized statistics equally. Each threshold solves Huber's robust-location equation and increases strictly with $n_i\varepsilon_i^2$. For fixed clipping thresholds and two specified Gaussian means, the likelihood-ratio test based on the full vector of releases maximizes finite-sample power. Compressing the vector to a positive-weight sum can strictly reduce power. For a common Bernoulli mean, we derive the minimum worst-case mean-squared error among fixed linear unbiased combinations of Laplace-privatized center means. For fixed $N$, $m$, and a common privacy budget, allocating observations as evenly as possible maximizes this error under record-level adjacency and minimizes it under center-level adjacency. Under record-level adjacency, we establish the minimax mean-squared error rate $(1+\sum_{i=1}^m\min\{n_i,n_i^2\varepsilon_i^2\})^{-1}$ over all estimators and all mechanisms that operate independently across centers and satisfy each center's privacy budget.</summary>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T18:52:35Z</published>
+    <arxiv:comment>49 pages, 12 figures, 8 tables. Code and data are available at https://github.com/aminrahimian/opt-dp-inference-data-partitions</arxiv:comment>
+    <arxiv:primary_category term="math.ST"/>
+    <author>
+      <name>M. Amin Rahimian</name>
+    </author>
+    <author>
+      <name>Marios Papachristou</name>
+    </author>
+    <author>
+      <name>Yuxin Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49054v1</id>
+    <title>Learning with empirical measures: practical transformers with universality guarantees</title>
+    <updated>2026-12-30T18:32:42Z</updated>
+    <link href="https://arxiv.org/abs/2612.49054v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49054v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose the Quantile Transformer, a transformer-based architecture for learning with empirical measures. This architecture alleviates the computational burden of existing transformer layers for this task, which either require all-to-all particle interactions or rely on expensive optimal transport subprocedures. For measures on $\mathbb R$, we encode each empirical measure as a finite-dimensional token derived from order statistics and establish universal approximation guarantees for continuous maps on compact classes. For measures on $\mathbb R^d$, we extend both the construction and the universality result to compact classes of elliptical distributions using finitely many one-dimensional projections. Preliminary synthetic experiments validate our approach in terms of both learning performance and computational efficiency.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T18:32:42Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Maria-Luiza Vladarean</name>
+    </author>
+    <author>
+      <name>Pouria Fatemi</name>
+    </author>
+    <author>
+      <name>Suvrit Sra</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49043v1</id>
+    <title>AGAM: Alignment-Gated Momentum For Deep Learning Optimization</title>
+    <updated>2026-12-30T18:25:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.49043v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49043v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Momentum-based optimizers underpin modern deep learning training, relying on accumulated past gradients to provide a reliable descent direction. In practice, however, changing local loss geometry and mini-batch noise routinely violate this assumption, causing an optimizer's proposed update direction to become misaligned with the current gradient. We introduce AGAM, a state-preserving, drop-in gating mechanism for momentum-based optimizers, implemented as a two-line modification with minimal computational overhead and no additional hyperparameters. AGAM transiently attenuates the contribution of historical momentum via a tensor-wise, alignment-adaptive gating coefficient. We instantiate AGAM with SGDM, AdamW, and Lion, characterize their exact relationship to quasihyperbolic optimization, and establish a sharp descent certificate for AGAM-SGD. Empirical evaluations across ResNet image classification, MAE ViT pre-training, and LLM fine tuning demonstrate that AGAM-augmented optimizers consistently outperform both their base optimizers and alignment-aware baselines.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T18:25:05Z</published>
+    <arxiv:comment>51 pages, 29 figures, 12 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Omar AlSuwaidi</name>
+    </author>
+    <author>
+      <name>Mohamed AlHajri</name>
+    </author>
+    <author>
+      <name>Yusra Abdulrahman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49041v1</id>
+    <title>Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget</title>
+    <updated>2026-12-30T18:24:22Z</updated>
+    <link href="https://arxiv.org/abs/2612.49041v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49041v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives in the form of average proxy quality that need not align with these deployment metrics. In this paper, we develop ReCal-Route, a budget-aware framework that directly optimizes the user-specified classification metric. In particular, we use a quasi-linear representation to formulate routing as a mixed-integer linear program with nuisance parameters. Furthermore, we introduce a post-call recalibration that uses the returned prediction to further improve decisions without additional model calls. For theoretical guarantees, we derive regret bounds in terms of probability and cutoff estimation error. We apply the method to a real-world safety violation detection problem at a tech company and find that ReCal-Route improves upon the competing methods in F1.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T18:24:22Z</published>
+    <arxiv:comment>28 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Viet Vu</name>
+    </author>
+    <author>
+      <name>Lihua Lei</name>
+    </author>
+    <author>
+      <name>Zhenyu Zhao</name>
+    </author>
+    <author>
+      <name>Xiaoman Luo</name>
+    </author>
+    <author>
+      <name>Sui Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49037v1</id>
+    <title>Anisotropic Gaussian Follow-the-Perturbed-Leader for Structured Online Learning</title>
+    <updated>2026-12-30T18:23:46Z</updated>
+    <link href="https://arxiv.org/abs/2612.49037v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49037v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In online learning with a finite set of actions in $\mathbb{R}^d$ and linear rewards, follow-the-perturbed-leader (FTPL) is oracle-efficient, requiring a single linear optimisation per round, but its regret is well understood mainly when the perturbations are independent across coordinates. We present a regret bound for Gaussian FTPL with an arbitrary covariance, in terms of a novel measure of the mutual compatibility of the covariance and the action and reward sets. Using our bound, we show that for maximum matchings of the complete graph on $2m+1$ vertices with rewards determined predominantly by vertex values, anisotropic FTPL achieves the minimax regret rate $Θ(\sqrt{T\log m})$, while IID Gaussian FTPL with any predetermined sequence of variances has worst-case regret $Ω(\sqrt{T m \sqrt{ \log m}})$. For IID Gaussian perturbations, our bound recovers the best known FTPL rates for structured online learning with general action sets and, because it accounts for how well separated the actions are, gives sharper rates in some cases. In particular, for binary action sets in which every action has the same number of ones and any rewards taking values in $[0,1]$ on every action, IID Gaussian FTPL achieves minimax rates up to log factors when the actions are sufficiently separated, including for random action sets of moderate size, and for any such action set after a suitable (though non-constructive) change of representation.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T18:23:46Z</published>
+    <arxiv:comment>37 pages, 0 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Jeffrey Negrea</name>
+    </author>
+    <author>
+      <name>Alexander Terenin</name>
+    </author>
+    <author>
+      <name>Gabriele Farina</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.49014v1</id>
+    <title>Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache</title>
+    <updated>2026-12-30T18:08:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.49014v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.49014v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The key-value (KV) cache dominates the memory of long-context inference and is increasingly stored and shared across memory tiers. We present FaP, a training-free transform coder for the KV cache. Tokens of different kinds, such as attention sinks, delimiters and ordinary content, have different statistics, so no single basis suits them all. The coder therefore learns several principal-component bases per layer and codes each token in the one that represents it with the least error. Keys are coded in coordinates compatible with the rotary position embedding (RoPE) and weighted by how much the queries use each direction. FaP then gives each coefficient between 0 and 8 bits, choosing the split that minimises the measured distortion within the bit budget (a Lagrangian rule), and charges every piece of metadata to that budget. We compare it with five published methods under the same prefill, calibration data and bit accounting. The recipe was frozen on four development models and run unchanged on five instruction-tuned models not used in development, one from a new family. At 3 bits, FaP keeps 73-83% of LongBench answers identical to the uncompressed model, against 58-76% for AATC, the strongest published transform coder. The gap is significant on every model after Holm correction, and also at 2.7 bits and under chunked prefill. FaP wins all 20 comparisons with four 3-3.5-bit baselines (KVTC, WUSH-KV, KIVI-style, Hadamard-int3). In official LongBench score we detect no difference from the uncompressed model, nor from FP8, which takes 2.7 times more memory, and FaP stays within 0.6 points of the original on RULER from 4k to 32k tokens. Real byte buffers decode bit-identically at 3.0 bits per element, with a resident cache of 0.19 of fp16. Ablations locate where 3-bit caches fail: metadata cost, attention sinks away from position 0, unseen vocabulary in the first layer, and value sinks.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T18:08:29Z</published>
+    <arxiv:comment>31 pages, 3 figures, 10 tables</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Juan Aparicio</name>
+    </author>
+    <author>
+      <name>Xavier Barber</name>
+    </author>
+    <author>
+      <name>Juanjo Milla</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.48989v1</id>
+    <title>Best-Of-Both-Worlds Causal Bandits With Mediator Feedback</title>
+    <updated>2026-12-30T17:57:10Z</updated>
+    <link href="https://arxiv.org/abs/2612.48989v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.48989v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study a bandit setting described by a causal graph $A\to Z\to\ell\gets U$, where $A$ is an action, $Z$ is an observable mediating state separating $A$ from the loss $\ell$, and $U$ is an unobserved variable. The setting has been proposed and studied independently in the causality literature under the name of causal bandits with post-action context, and in the classical bandit literature under the name of bandits with mediator feedback. Similar to both bodies of literature, we assume that the mapping $A\to Z$ is known. We propose a best-of-both-worlds algorithm, Causal Tsallis-INF, which provides a worst-case regret guarantee for adversarial $U$ and instance-dependent regret guarantees for stochastic $U$, as well as other forms of $U$ for which the regret satisfies the self-bounding constraint of Zimmert and Seldin (2021). Our setting matches the one studied by Eldowa et al. (2024) in the classical bandit literature and generalizes the setting studied in the causal bandit literature, where $U$ is assumed to be stochastic (Lu et al., 2020). We advance both strands of literature. First, our stochastic regret bound adapts to the smaller of the action and attainable mediator complexities. Moreover, we show that constant stochastic regret is achievable whenever the optimal action covers all reachable mediators. Second, our adversarial guarantee adapts to the smaller of the action and mediator cardinalities. Empirically, Causal Tsallis-INF is competitive with Causal Thompson Sampling and Causal UCB2 in stationary environments, and, unlike our algorithm, the latter are not robust to nonstationary $U$. At the same time, our algorithm consistently outperforms best-of-both-worlds EXP4 and SPM in all experiments. These empirical results hold under mechanism learnt from data.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T17:57:10Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Hubert Drazkowski</name>
+    </author>
+    <author>
+      <name>Wei-Cheng Lee</name>
+    </author>
+    <author>
+      <name>Francesco Orabona</name>
+    </author>
+    <author>
+      <name>Yevgeny Seldin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.48777v1</id>
+    <title>Gaussian Process Covariances for the Prediction Error of Boosted Trees</title>
+    <updated>2026-12-30T16:23:32Z</updated>
+    <link href="https://arxiv.org/abs/2612.48777v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.48777v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Gradient-boosted trees do not report how far a prediction may be from the regression function or how errors at different inputs are related. We model the error of a fitted boosted model as a Gaussian process whose mean is the boosted prediction, whose scale comes from held-out residuals after a noise variance is removed, and whose covariance shape is supplied separately. Boosting through fixed trees and then back through them in reverse order is a block symmetric Gauss--Seidel sweep. It is therefore exactly a Gaussian process posterior mean at every input, with explicit prior and posterior covariances. Because CatBoost computes the forward half of this sweep once its splits are chosen, the covariance can be attached to a fitted CatBoost model. For the scale, the cancellation of shared noise known from comparing models by cross-validation, applied to held-out residuals and a noise estimate from trees grown without the response, gives a consistency condition under second moments. In our synthetic, plasmode and real-data experiments, covariances from the fitted CatBoost trees track the error of a single model better than adversarial forest kernels and small ensembles, and about as well as large ensembles at a fraction of the cost. Intervals from a boosting variant built for inference undercover, because its error is mostly bias. No shape captures the systematic part of the error, the noise estimate fails when trees grown without the response cannot represent the regression function, and for intervals on the response a model of the noise variance matters more than the error covariance.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T16:23:32Z</published>
+    <arxiv:comment>33 pages, 19 tables</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Agus Sudjianto</name>
+      <arxiv:affiliation>KnowlytiX.ai</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Aijun Zhang</name>
+      <arxiv:affiliation>StatSoft.org</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.48748v1</id>
+    <title>Pretraining Supplies the Target in Dimension Reduction</title>
+    <updated>2026-12-30T16:11:42Z</updated>
+    <link href="https://arxiv.org/abs/2612.48748v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.48748v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dimension reduction is a fundamental task in statistics, but the quantity the coordinates should represent is unobserved and rarely specified. Existing methods optimize a fixed objective function, so a signal that it does not measure is lost. Their results change when variables are rescaled or variables computed from others are added, and tuning parameters can make noise appear as structure. We define an estimand, the latent position of each observation, through distances between the distributions that generate the observations. It requires no parametric model, contains the target of principal component analysis as a special case, and is identifiable when the orders of the observations and variables are arbitrary. To estimate it, we propose PLACE (Pretrained LAtent Coordinate Estimation), a neural network that approximates the posterior mean and is trained on simulated data with known positions. Without tuning, it returns coordinates, a visualization, a suggested number of dimensions, and the expected error of each position. In simulations, PLACE is close to or better than the best existing method for every mechanism, whereas each existing method fails for some. For real data, its coordinates predict outcomes at least as accurately on average and are more stable when computed variables are added.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T16:11:42Z</published>
+    <arxiv:comment>35 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Doudou Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.48738v1</id>
+    <title>When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis</title>
+    <updated>2026-12-30T16:07:57Z</updated>
+    <link href="https://arxiv.org/abs/2612.48738v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.48738v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We examine whether synthetic training data can help researchers construct economically informative measures from financial text when human-labelled data are scarce, costly to obtain, or proprietary. We develop a generate-tag-consensus procedure that uses generative language models to construct labelled financial text across six classification tasks. Despite differences in sentence-level classification accuracy, our sentiment classifier and the human-supervised benchmark produce highly correlated measures of executive tone across 27,295 earnings calls and yield similar positive coefficients in separate regressions of three-day abnormal returns. On human-labelled synthetic text, our classifiers outperform the available benchmarks for forward-looking statements and four-category ESG classification. Our findings suggest that synthetic supervision offers a practical approach to constructing reproducible measures from financial text through deterministic inference and highlight the importance of validating these measures in their intended empirical applications.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T16:07:57Z</published>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Eghbal Rahimikia</name>
+    </author>
+    <author>
+      <name>Kai Zhang</name>
+    </author>
+    <author>
+      <name>Ser-Huang Poon</name>
+    </author>
+    <arxiv:doi>10.2139/ssrn.7825304</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.2139/ssrn.7825304" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.48676v1</id>
+    <title>When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement</title>
+    <updated>2026-12-30T15:38:22Z</updated>
+    <link href="https://arxiv.org/abs/2612.48676v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.48676v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study recursive self-improvement through agent skills (Agent Skill RSI), in which agents continually learn how to improve their skills more effectively as they refine them. We develop a finite-budget mathematical framework for the joint evolution of skill libraries and context-dependent skill editors. We compare an editor that learns from historical diagnostic comparisons with a frozen editor under the same proposal, validation, and selection protocol. Under structural ordering and common-support assumptions, full ranking, and sufficiently small positive learning steps, we establish necessary and sufficient conditions for strict gains in expected terminal reference utility, expected capped hitting time, and success probability by a prescribed deadline. These conditions identify an interaction between informative historical comparisons, recurrence of the corresponding feedback context, and the value of subsequent decisions. We further obtain stochastic dominance of capped hitting times and characterize when editor learning reduces the proposal budget required for a prescribed success probability. Separately, we establish concentration of the editor's method weights under informative comparisons and quantify its editing advantage on identical library and feedback inputs. Finite-step and finite-sample bounds describe how ranking and credit errors affect these guarantees. The results distinguish improvements in evolving skill libraries from improvements in the ability to edit them, clarifying when learning to improve pays off.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T15:38:22Z</published>
+    <arxiv:comment>63 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Yuling Jiao</name>
+    </author>
+    <author>
+      <name>Lican Kang</name>
+    </author>
+    <author>
+      <name>Defeng Sun</name>
+    </author>
+    <author>
+      <name>Xiang Zeng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.48563v1</id>
+    <title>Risk-Averse Counterfactual Decision-Making under Bandit Feedback</title>
+    <updated>2026-12-30T14:47:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.48563v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.48563v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prediction sets have recently been shown to be optimal for risk-averse decision-making based on factual losses. In this work, we extend this optimality result to counterfactual losses, i.e., to losses dependent on multiple potential outcomes, assuming access only to the factual outcome (bandit feedback). To account for the unidentifiability of the joint distribution of potential outcomes, we adopt a distributionally robust formulation of the decision problem. We establish that the problem can be equivalently solved by optimizing over prediction sets in the space of potential outcomes that are obtained by merging marginal e-values or p-values. For a class of pairwise counterfactual losses, including several notions of regret, we explicitly characterize the oracle solution. Building on these results, we develop an optimize-then-calibrate procedure with finite-sample risk guarantees and evaluate it on synthetic data and a real-world large language model routing task.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T14:47:52Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Matteo Zecchin</name>
+    </author>
+    <author>
+      <name>Osvaldo Simeone</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.48516v1</id>
+    <title>Minimax Universal Encoder Libraries</title>
+    <updated>2026-12-30T14:18:53Z</updated>
+    <link href="https://arxiv.org/abs/2612.48516v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.48516v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The same data often serve many downstream tasks, yet under a limited information budget, an encoder trained for one task may discard information that another needs. We study universal encoder libraries, which hold a small number of encoders and use the best one when the task is revealed. Our objective is to minimize the worst-case excess log loss across tasks. Before training any encoder, we group the tasks by a sharing cost that bounds the added loss, and bound the number of encoders needed. Each encoder is then computed by linear programming with a provably vanishing optimality gap. A new task can reuse an encoder with a guaranteed probability. Otherwise, reweighting what the library has learned can serve exponentially more tasks than the encoders alone. Fine-tuning is needed only when both fail, and for i.i.d. tasks, the $n$-th new task requires it with probability $o(1/n)$ under a mild condition. Simulations validate our main theorems and closely match the theoretical predictions. On image and census data, our method reaches every target loss with the fewest encoders, on average $30\%$ and $26\%$ fewer than the best existing method. It serves $88\%$ of the new tasks without changing the library.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T14:18:53Z</published>
+    <arxiv:comment>32 pages, 5 figures, 5 tables. Comments are welcome!</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Dier Tang</name>
+    </author>
+    <author>
+      <name>Zhekai Liu</name>
+    </author>
+    <author>
+      <name>Jiaxu Zhou</name>
+    </author>
+    <author>
+      <name>Xinjie Yuan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.48501v1</id>
+    <title>Conformal Inference on Success Counts: From Tests to Design</title>
+    <updated>2026-12-30T14:06:57Z</updated>
+    <link href="https://arxiv.org/abs/2612.48501v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.48501v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many screening experiments require several hits, that is, candidates whose outcomes meet a prespecified criterion. We introduce two conformal procedures for planning these experiments before the candidate outcomes are observed. Given a target number of hits, A-Hit determines when to stop adding candidates to a sequence. It reports the first sequence length at which the data provide sufficient evidence that the sequence contains at least the target number of hits. For a fixed-size batch candidate sequence, B-Hit reports the largest integer c for which the data provide sufficient evidence that the batch contains at least c hits. Both procedures use prediction scores and labeled calibration data to test nested hypotheses about the number of hits. We construct conformal p-values for these tests without enumerating the possible locations of the hits. Under exchangeability, each procedure controls the probability of overstating the number of hits in finite samples. Empirical error rates stay below the nominal levels in our simulations. We also illustrate both procedures in molecular screening.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T14:06:57Z</published>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Yechen Fang</name>
+    </author>
+    <author>
+      <name>Rayane Laabid</name>
+    </author>
+    <author>
+      <name>Christine Shen</name>
+    </author>
+    <author>
+      <name>Hui Zou</name>
+    </author>
+    <author>
+      <name>Sean Xiang Yu</name>
+    </author>
+    <author>
+      <name>Archer Yi Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.48437v1</id>
+    <title>KL convergence of SGLD algorithm under a fourth-moment stochastic-gradient noise assumption</title>
+    <updated>2026-12-30T13:25:06Z</updated>
+    <link href="https://arxiv.org/abs/2612.48437v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.48437v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Stochastic gradient Langevin dynamics has been a very popular machine learning algo- rithm in Machine learning for both sampling and optimization tasks. The article tackles the problem of bounding the KL divergence of the SGLD algorithm and the Langevin SDE in the long run, under a fourth moment stochastic gradient noise assumption. We also provide non-asymptotic rates of convergence guarantees for the performance of the algorithm from sampling under Log-sobolev inequality matching the state of the art rates of the full-gradient case. We also provide similar results, for the convex case. We apply our estimates to give non-asymptotic guarantees for the performance of SGLD algorithm as an optimizer in both non-convex and convex regimes.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-30T13:25:06Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Iosif Lytras</name>
+    </author>
+  </entry>
+</feed>
